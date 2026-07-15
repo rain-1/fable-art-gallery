@@ -1,0 +1,12 @@
+# The art itself is not ours to vendor — it is pulled from the artists' own
+# repos and sites by the pipeline. Run `npm run art` to rebuild it.
+art/
+raw/
+public/art/
+public/manifest.json
+public/manifest.build.json
+
+node_modules/
+dist/
+shots/
+probe/

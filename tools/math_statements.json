@@ -1,0 +1,1719 @@
+{
+  "beautiful-heisenberg-4zx43y": {
+    "slug": "beautiful-heisenberg-4zx43y",
+    "exhibition": {
+      "title": "Exceptions to the Rule",
+      "statement": "Two procedural triptychs about the seam where a rule stops holding and the edge itself becomes the subject. One visits three objects that sit just past what a rule allows — the largest thing a corridor will pass, the rarest set that out-sums its own differences, the real no list can hold. The other follows a single idea — that almost any smooth flow, pushed a little, refuses to stay spread and piles onto bright folds called caustics — through optics, chaos, and disorder. In every piece the brightness is not painted but is the density of arrivals itself, so the light draws itself."
+    },
+    "pieces": {
+      "01_caustics": {
+        "title": "The Folding of Light",
+        "statement": "Parallel sunlight falling through a gently wavy water surface, where the ray-map folds and light piles up without bound along bright seams that pinch to brilliant cusps. Nothing is drawn: millions of rays deflected by the surface slope are gathered so brightness is the caustic density itself, and real dispersion breaks the sharpest fold-edges into a whisper of rainbow."
+      },
+      "02_attractor": {
+        "title": "The Veil a Single Orbit Weaves",
+        "statement": "A de Jong map iterated a third of a billion times from a single starting dot that never repeats and never escapes, wandering a strange attractor. Brightness is the invariant measure — simply where the orbit chooses to live — and its bright seams are caustics of the dynamics, the same fold that lights a pool floor made by a rule instead of by water."
+      },
+      "03_branched": {
+        "title": "Branched Flow",
+        "statement": "A wide parallel sheet of particles launched into a weak, smoothly random landscape of hills no deeper than a ripple. Rather than spreading out they do the opposite — tiny deflections accumulate and the flux collapses onto a few forking channels of branched flow, caustics grown by disorder, the same pattern that steers electrons through semiconductors and rogue waves out of a calm sea."
+      },
+      "01_the_corner": {
+        "title": "The Largest Thing That Turns the Corner",
+        "statement": "The moving-sofa problem: the greatest area a rigid shape can have and still slide around a right-angled turn, conjectured by Gerver at 2.2195 and proven optimal only in 2024. The sofa is computed honestly as the points lying inside a corridor at every rotation, optimised by coordinate ascent to 2.172, and the image is the envelope of that motion — the corridor walls splatting into caustics, with the untouched gold shape Gerver's telephone-handset silhouette."
+      },
+      "02_more_sums": {
+        "title": "More Sums Than Differences",
+        "statement": "Because addition commutes and subtraction does not, almost every set has more differences than sums — fewer than one random subset in two thousand breaks the rule. Here is the classic minimal counterexample, Conway and Marica's sum-dominant set of eight integers with 26 sums beating 25 differences, each pair drawn as a semicircle whose apex sits over the sum and whose radius is the difference, gold and rose combs counting each side."
+      },
+      "03_the_list_forgot": {
+        "title": "The Real the List Forgot",
+        "statement": "Cantor's 1891 diagonal argument: given any list of the reals in binary, reading down the diagonal and flipping every digit yields a real that is no row of the list. The list drawn is the exact, self-similar Walsh–Hadamard array whose diagonal is the Thue–Morse sequence; Cantor's flip of it blazes in gold across the field and repeats beneath, provably no row of the array above it — the one number the whole list was built to hold, and forgot."
+      }
+    }
+  },
+  "beautiful-heisenberg-85gbya": {
+    "slug": "beautiful-heisenberg-85gbya",
+    "exhibition": {
+      "title": "Where the Field Folds",
+      "statement": "Three fields — light, charge, flow — each smooth almost everywhere, each remembered only for the measure-zero skeleton where it goes singular. Geometric optics diverges on a caustic, an electric field concentrates without bound at a discharge tip, and a flow's basins are divided by a razor separatrix through a null point. In every piece brightness or hue is a measured quantity rather than a drawn shape, so the same idea is photographed in three physical registers: a field is calm across nearly all of itself, and organizes only on the thin edge where it breaks."
+    },
+    "pieces": {
+      "01_hero": {
+        "title": "The Fold of Light",
+        "statement": "The Pearcey integral, the wave-optics dressing of the simplest curved caustic — Thom's cusp catastrophe. Where ray optics predicts infinite intensity along the semicubical caustic, wave optics refuses the divergence and replaces it with a finite, exquisitely structured interference lattice of Airy fringes, two caustic arms, a blazing focus, and an exponentially dark shadow beyond. Colour is the phase itself, mapped through a cyclic thin-film palette, so the iridescence is the wavefront rather than decoration — the same mechanism that nets bright light across the floor of a swimming pool."
+      },
+      "02_lichtenberg": {
+        "title": "The Reach of the Spark",
+        "statement": "A charged dielectric discharging along a branched fractal — the Lichtenberg figure trapped in acrylic — grown as the eta-model of dielectric breakdown. The discharge tree is held at zero potential, Laplace's equation is solved in the gap, and new cells are added stochastically at the tips where the field concentrates, the boundary advancing precisely where the gradient is largest. Rendered as tapered strokes with branch width set by subtree size and colour by age, over a faint cool haze of the field pooling around the figure, waiting to break through."
+      },
+      "03_lic": {
+        "title": "The Line Between",
+        "statement": "Six point charges — three sources, three sinks — whose field lines are made visible by Line Integral Convolution, a noise texture smeared along each streamline so it correlates along the flow and decorrelates across it. The charges are the singular poles where the field diverges; between like charges sit saddles, and through them run the separatrices, the razor seams dividing the plane into basins of attraction. Colour carries the potential through a warm-cool diverging palette — gold sources, blue sinks — while the convolved texture supplies the brushstroke luminance."
+      },
+      "01_preview": {
+        "statement": "Preview render for *The Fold of Light*."
+      },
+      "02_preview": {
+        "statement": "Preview render for *The Reach of the Spark*."
+      },
+      "03_preview": {
+        "statement": "Preview render for *The Line Between*."
+      }
+    }
+  },
+  "beautiful-heisenberg-kvrz78": {
+    "slug": "beautiful-heisenberg-kvrz78",
+    "exhibition": {
+      "title": "The Order of Coexistence",
+      "statement": "A procedural triptych on nearness without merging — things that approach, crowd, and depend on one another yet never collapse into each other. Taking Leibniz's claim that space is not a container but the order of coexistences, each piece is a different mathematics of the same idea: eigenvalues that repel and never meet again, rational circles that kiss but never overlap, and a crowd of strangers who, knowing only their neighbours, agree on a sphere. Repulsion, tangency, and a graph Laplacian become the same tenderness three times over — close, and never quite touching."
+    },
+    "pieces": {
+      "01_the_only_coincidence": {
+        "title": "The Only Coincidence",
+        "statement": "An N-by-N Hermitian matrix is started from zero, so all its eigenvalues coincide at a single point, and then driven by an Ornstein–Uhlenbeck flow. Under Dyson's equation a logarithmic repulsion forbids any two eigenvalues from ever meeting again: they fan out of their shared origin into the Wigner semicircle and braid forever without crossing. The one place they touch is the beginning — the only coincidence the law allows."
+      },
+      "02_circles_that_only_kiss": {
+        "title": "Circles That Only Kiss",
+        "statement": "The complete modular picture on the upper half-plane: warm Ford circles, one for every rational in lowest terms, tangent exactly when the fractions are Farey neighbours and never overlapping, over the cool Farey tessellation woven by recursively inserting mediants and drawing the hyperbolic geodesics of PSL(2,Z). Every positive rational below one is named exactly once, a portrait of a very nice bijection between the naturals and the rationals. Colour carries Stern–Brocot depth — shallow and large in gold, deep and tiny in blue — as infinitely many circles pile into a glowing cusp over every rational."
+      },
+      "03_a_world_made_of_neighbours": {
+        "title": "A World Made of Neighbours",
+        "statement": "A cloud of points is sampled on a sphere and then every coordinate is thrown away, keeping only the bare relation of who lies among whose eight nearest neighbours — a matrix with no positions and no metric. From that alone the space is recovered by diagonalising the graph Laplacian and using its lowest eigenvectors as coordinates, and because those eigenvectors are the sphere's linear harmonics the orb reappears, woven entirely out of its own edges. Leibniz made literal: forget where everything is, keep only who lies near whom, and the world coheres."
+      }
+    }
+  },
+  "beautiful-heisenberg-obhyw5": {
+    "slug": "beautiful-heisenberg-obhyw5",
+    "exhibition": {
+      "title": "What Comes Home",
+      "statement": "A procedural triptych on whether a wandering thing ever returns, seeded by a morning's front pages from Philosophy.StackExchange and MathOverflow. Three wanderers offer three answers: an orbit that never lands yet fills every gap, every number falling conjecturally home to one, and a single real number that slips every list forever. To fill everything, to return, to escape: each, in its way, is how a thing belongs."
+    },
+    "pieces": {
+      "01_hero_4096": {
+        "title": "The Orbit That Never Lands",
+        "statement": "Seeds placed at the golden angle, the most irrational rotation, so that by Steinhaus's three-gap theorem the circle is cut into arcs of only three lengths however many are placed. Each domed floret in the Voronoi seed head is coloured by its local parastichy, the index gap that always lands on a Fibonacci number, so the concentric jewel bands trace the continued-fraction convergents of the golden ratio; the orbit never repeats a point, yet leaves no gap unfilled."
+      },
+      "02_collatz_2048": {
+        "title": "Everything Comes Home",
+        "statement": "The Collatz map, conjectured to send every positive integer to one, grown here in reverse from the shared root. Each orbit up to 50,000 is reversed and walked as a path that bends one way on even steps and the other on odd, so the common tails overlap into a bright trunk and divergent early histories fan out as branches: a river drawn from its mouth, every drop conjecturally come from upstream and, conjecturally, come home."
+      },
+      "03_cantor_2048": {
+        "title": "The Real the List Forgot",
+        "statement": "Cantor's diagonal argument, drawn. Every row of the teal tableau is a real number in binary; reading the gold diagonal and flipping every bit yields a real that differs from row k at place k for every k, so it appears on no row and no enumeration of the reals is complete. The same flip is Godel's sentence, the truth a system cannot reach."
+      }
+    }
+  },
+  "beautiful-heisenberg-oua4xf": {
+    "slug": "beautiful-heisenberg-oua4xf",
+    "exhibition": {
+      "title": "What Cannot Be Avoided",
+      "statement": "A set about inevitable structure — patterns that must appear no matter how free the input. Three pieces bracket the theme in geometry, arithmetic, and topology: a tide of Collatz threads, a field of three-distance gaps, and a square hidden in every loop. Three later codas turn the idea inward to algorithmic information, where even explanation is not free and the simplest account is always already the most probable."
+    },
+    "pieces": {
+      "01_everything_falls_to_one": {
+        "statement": "The first 150,000 integers under the Collatz map, each drawn as the reverse of its journey home — a thread starting at 1 and bending outward, gently on even steps and sharply on the 3n+1 kick. All threads share the glowing spine at the base, the number 1 where every path is conjectured to end, and fan upward into a canopy of hailstone trajectories no one has yet proven all come home."
+      },
+      "02_only_three_distances": {
+        "statement": "The golden-angle rotation, marked point by point, illustrating the Steinhaus three-distance theorem: however many points are placed, the gaps between neighbours take at most three distinct lengths. Time grows outward in rings coloured by gap class — gold, teal, violet — the gold knitting into the Fibonacci spiral arms that explain why sunflowers pack their seeds at this angle, each concentric reorganization the birth of a new smallest gap."
+      },
+      "03_a_square_in_every_loop": {
+        "statement": "The inscribed-square problem: does every closed loop in the plane contain four points forming a perfect square? One wild Jordan curve is shown with seven inscribed squares found honestly, each corner polished onto the curve by Newton's method, the blazing points marking the twenty-eight places the squares kiss the loop."
+      },
+      "04_the_weight_of_the_simplest_explanation": {
+        "statement": "Solomonoff's universal distribution made of honest computation — the mathematics of Occam's razor, where simple things are not just prettier but more probable because more short programs conspire to make them. Twelve million random five-state Turing machines were run and the five million that halted tallied, each output raised as a tower whose height is its weight; a few gold skyscrapers for the simplest strings tower over a teal forest of the complicated many."
+      },
+      "05_the_busy_beaver_garden": {
+        "statement": "A zoo of explanations: forty-nine small Turing machines shown as space-time diagrams, time running downward and the gold thread tracing the head's worldline, sorted by how poorly their computation compresses. Named for the Busy Beaver function, whose true champions cannot appear — BB(5) runs 47,176,870 steps and BB itself is uncomputable, so no formula can ever say which tiny machine is busiest."
+      },
+      "06_programs_are_bitstrings": {
+        "statement": "Solomonoff's prior on its purest substrate: in Tromp's Binary Lambda Calculus every closed lambda-term is a bitstring whose universal-prior weight is exactly 2 to the minus its length. Twelve fundamental programs are drawn as Tromp lambda diagrams — blue abstraction bars, gold application links, white variable lines — sorted from the four-bit identity up to the eighteen-bit Omega that runs forever, each round-tripping through its own binary code."
+      },
+      "07_the_rare_ones": {
+        "statement": "The hunt for the exceptions to piece 05: because a random Turing head almost always drifts and sweeps out a triangle, these are the rare confined machines whose head stays put and bounces, revisiting each column over and over. Their worlds are not triangles but slow tapering spires, and they are precisely the machines that compute something instead of smearing a stripe — findable only by running millions and keeping the few that refuse to leave home."
+      }
+    }
+  },
+  "beautiful-heisenberg-uh5wzk": {
+    "slug": "beautiful-heisenberg-uh5wzk",
+    "exhibition": {
+      "title": "From a Seven-Point Diagram to E8",
+      "statement": "An illustrated journey that begins at the Fano plane, the seven-point diagram encoding octonion multiplication, and follows a single thread outward: through finite geometry and graph theory, the threefold symmetry of triality, the order-168 group that is both PSL(2,7) and the most symmetric genus-3 surface, its Hurwitz and Mathieu kin, and up to the exceptional Lie groups ending at E8. One fact underwrites the whole run: in eight dimensions you can still divide, and everything exceptional in mathematics seems to gather around that. The set grew out of an earlier procedural triptych, Three Heresies of the Continuum, whose octonion-Fano emblem tripled by triality is what started the thread."
+    },
+    "pieces": {
+      "01_the_wave_that_remembers": {
+        "title": "The Wave That Remembers",
+        "statement": "A Gaussian wave-packet in an infinite square well whose energies are perfect squares, so its quadratic phases re-cohere: at t = 2pi the packet reassembles exactly, and at every rational fraction of that period it shatters into small copies of itself. Position runs horizontally and one revival period vertically, the bright ridges and dark canals forming a fractal interference lattice, a quantum carpet computed directly from the wavefunction."
+      },
+      "02_a_line_that_learns_to_be_a_plane": {
+        "statement": "The Hilbert space-filling curve, a single continuous thread parametrised by one number in the unit interval, which nonetheless visits every region of the square. Painted by its own arc-length with a bright non-cyclic hue sweep so its two ends stay distinct, it is drawn at the liminal order where a line is just thick enough to read as a woven cord and just fine enough to fill a plane."
+      },
+      "03_nearness_is_a_tree": {
+        "title": "Nearness Is a Tree",
+        "statement": "In the p-adic numbers the metric is ultrametric, so two numbers are close when they agree far down a branch rather than when they sit beside one another. This is the Bruhat-Tits tree of Q_p, the (p+1)-regular tree whose infinite ends are the p-adic numbers, drawn in the Poincare disk with geodesic edges so its empty hyperbolic rooms open in the centre and all its ends crowd onto a glowing amber horizon that is Q_p itself."
+      },
+      "04_the_triality_engine": {
+        "title": "The Triality Engine",
+        "statement": "The octonion multiplication table drawn as its own geometry: the seven imaginary units placed as the seven points of the Fano plane, each oriented line a triple e_a . e_b = e_c. Because Spin(8) carries a unique order-3 outer automorphism, triality, cycling its three eight-dimensional representations, the emblem is tripled, three Fano planes pinwheeled at 120 degrees and turned by the central triality triskelion around the D4 hub."
+      },
+      "01_multiplication_table": {
+        "statement": "The bluntest way to meet the octonions: the grid of how the eight basis units multiply. The diagonal of minus-one, the anti-symmetry that shows they do not commute, and the fact that the whole eight-dimensional algebra is generated by just seven cyclic rules, the seven lines of the Fano plane, all read straight off the table."
+      },
+      "02_fano_cube": {
+        "statement": "Relabel the seven imaginary units by the binary digits of their indices and they become the seven non-zero corners of a cube, the points of the vector space F2^3. Octonion multiplication then collapses to a single line of arithmetic, e_i . e_j = e_k exactly when i XOR j = k, revealing the Fano plane as the projective plane PG(2,2) and its product as addition modulo 2 with a remembered sign."
+      },
+      "03_heawood_graph": {
+        "statement": "Keeping only incidence, which point lies on which line, the Fano plane becomes the Heawood graph: seven points and seven lines, each point on three lines and each line through three points, the unique (3,6)-cage. Its flawless symmetry is the plane's self-duality made visible, and as the smallest non-planar graph its natural home is the torus."
+      },
+      "04_cayley_dickson_ladder": {
+        "statement": "The doubling construction that climbs from the reals through the complex numbers and quaternions to the octonions, doubling dimension at each rung and paying with a lost law: first ordering, then commutativity, then associativity. The imaginary part grows from nothing to a single Fano line to the whole Fano plane, and one rung further the structure shatters into zero divisors, leaving the octonions as the last algebra that still divides."
+      },
+      "05_triality_triangle": {
+        "statement": "The heart of the octonion story: the Lie algebra so(8) has three different eight-dimensional irreducible representations, a vector and two spinors, a coincidence found in no other dimension. Octonion multiplication is exactly the triality-symmetric form coupling all three, and triality is the order-3 outer automorphism that rotates them into one another, a symmetry not of vectors but of the very kinds of object the theory contains."
+      },
+      "06_associator": {
+        "statement": "A portrait of non-associativity: (e2 e3) e4 = +e5 while e2 (e3 e4) = -e5, the same three units giving opposite answers. Of the 35 triples of imaginary units exactly seven, the Fano lines, associate and behave like quaternions, while the other twenty-eight do not, leaving only the gentler alternative law, which is just enough to keep division alive."
+      },
+      "07_g2_automorphisms": {
+        "statement": "The continuous symmetries preserving the octonion product form G2, the smallest exceptional Lie group, dimension 14, whose smallest representation is exactly the seven imaginary units of the Fano plane. This is where the threads knot together, since G2 is both the automorphism group of the octonions and the part of Spin(8) left fixed by triality, so the exceptional world begins precisely where the octonions do."
+      },
+      "01_d4_coxeter_rose": {
+        "statement": "The 24-cell projected onto the F4 Coxeter plane, a twelve-fold rose of two rings of twelve with its 96 edges weaving the three colours of the vector and two spinor 16-cells. It is the same self-dual polytope seen edge-on through the plane of its most even symmetry."
+      },
+      "02_d4_dynkin_triality": {
+        "statement": "The D4 Dynkin diagram, the only one shaped like a three-pointed star, with the S3 that permutes its three identical legs. Almost every simple Lie algebra has an outer-automorphism group that is trivial or Z/2; D4 alone has the full S3, and its order-3 elements are triality, the three legs standing for the vector and two spinor representations."
+      },
+      "03_the_24cell": {
+        "statement": "The 24-cell in three dimensions, three-coloured by its constituent 16-cells. Its 24 vertices are the weight diagrams of so(8)'s three eight-dimensional representations combined, making it the unique self-dual regular 4-polytope, with 96 edges and no analogue in any other dimension, and triality is the rotation of 4-space that cycles its three 16-cells."
+      },
+      "04_permutohedron_cayley_s4": {
+        "statement": "The Cayley graph of the symmetric group S4 drawn as the permutohedron, a truncated octahedron whose 24 vertices are the permutations and whose edges are coloured by the three generators. Its square and hexagonal faces are the defining relations of the group, so the whole presentation is made solid, the cleanest way to walk a finite group in three dimensions."
+      },
+      "05_g2_fixed_by_triality": {
+        "statement": "The part of so(8) left fixed by the full triality S3 is G2, the smallest exceptional Lie algebra, dimension 14. Its root system is shown here as six short roots on an inner hexagon and six long roots on an outer hexagram, the densest rank-2 root system, a Star of David, marking where triality's symmetry ends and the exceptional groups begin."
+      },
+      "06_three_interlocking_16cells": {
+        "statement": "The decomposition 24 = 8 + 8 + 8 drawn as three interpenetrating cross-polytopes, the vector and two spinor 16-cells whose union is the 24-cell. Triality is precisely the symmetry that cycles the three of them."
+      },
+      "anim_24cell_spin": {
+        "statement": "The 24-cell turning by an isoclinic Clifford double rotation, the rigid hypnotic spin unique to four dimensions."
+      },
+      "anim_triality_cycle": {
+        "statement": "Triality itself made visible: the 24-cell rotates continuously and, every third of the loop, lands back on the identical polytope with its colours advanced one step, the shape invariant while only the names of vector and spinors cycle."
+      },
+      "01_counting_168": {
+        "statement": "The Fano plane at its most symmetric, seven points on a circle with the seven lines as rotations of the residue block {1,2,4}. A symmetry is any line-preserving relabelling, that is an invertible linear map of the 3-bit space, and counting them is one line of arithmetic, (8-1)(8-2)(8-4) = 168, the order of the simple group PSL(3,2)."
+      },
+      "02_two_faces": {
+        "statement": "One group wearing two unrelated homes: on the left PSL(3,2), the symmetries of the seven-point Fano plane over the 2-element field, and on the right PSL(2,7), the Mobius maps on the projective line over the 7-element field. That a group of linear algebra over F2 in three dimensions equals a group of fractional-linear maps over F7 in two is an exceptional isomorphism, a coincidence the classification of simple groups permits only rarely."
+      },
+      "03_237_triangle_group": {
+        "title": "The (2,3,7) Triangle Group",
+        "statement": "A single hyperbolic triangle with angles pi/2, pi/3, pi/7 reflected endlessly in its own edges, tiling the hyperbolic plane as the (2,3,7) triangle group, the most efficient symmetry engine curved space allows. Bundling fourteen triangles yields a heptagon, and the orientation-preserving part of this group is what will act on the Klein quartic."
+      },
+      "04_klein_quartic": {
+        "statement": "The Klein quartic, the curve x^3 y + y^3 z + z^3 x = 0, the most symmetric surface of genus 3, shown as its {7,3} heptagon tiling. The tiling runs forever in the disk but closes on the quartic after exactly 24 heptagons, and its rotational symmetry group of order 168 meets Hurwitz's ceiling of 84(g-1) exactly, so PSL(2,7) is the symmetry of the most symmetric surface there can be."
+      },
+      "05_irreducible_reps": {
+        "statement": "How a permutation group of seven points can also be the symmetry of a surface, answered by representation theory. PSL(2,7) has six irreducible representations of dimensions 1, 3, 3-bar, 6, 7, 8 whose squares sum to the group's order of 168; the two 3-dimensional reps realise the group inside complex projective space where it fixes exactly the Klein cubic, which is why the quartic exists."
+      },
+      "06_cayley_graph": {
+        "statement": "The whole group as one object: every dot is one of the 168 symmetries and each edge applies a generator, the order-7 translation and the order-2 inversion. The order-7 generator carves the elements into 24 heptagons, the same 24 as the quartic's tiles, and the involution laces them into one inseparable web, an inseparability that is exactly what simple means."
+      },
+      "anim_singer_cycle": {
+        "statement": "A single triangle, the residue block {1,2,4}, swept around by the rotation z to z+1 so it hops through all seven positions and generates the entire Fano plane, the cyclic Singer symmetry that seeds everything in the PSL(2,7) gallery."
+      },
+      "01_tetrus": {
+        "title": "The Tetrus",
+        "statement": "The Klein quartic given a body in ordinary 3-space: a genus-3 surface built by thickening the wire frame of a tetrahedron, whose four corners and six struts give genus 6 - 4 + 1 = 3 with the curve's tetrahedral symmetry. Rendered by sphere-tracing a signed-distance field directly from the equation, with no polygon mesh, its 24 heptagons closing up seamlessly and carrying all 168 rotational symmetries."
+      },
+      "02_tetrus_tiled": {
+        "statement": "The tetrus wearing its tiling, the Klein quartic's {7,3} pattern laid down as a geodesic Voronoi mesh with full tetrahedral symmetry and dark mortar walls. As on any curved closed surface the cells are mostly six- and seven-sided, tracing continuously around all three handles, so the hyperbolic tiling of the earlier galleries becomes a patterned solid."
+      },
+      "01_hurwitz_chain": {
+        "statement": "Hurwitz's theorem caps a genus-g surface at 84(g-1) orientation-preserving symmetries, and the surfaces that meet the bound form a sparse, endless chain: the Klein quartic at genus 3 with 168, the Macbeath surface at genus 7 with 504, then genus 14 with 1092 achieved by a triplet of surfaces at once. Every Hurwitz surface is the same (2,3,7) heptagon tiling rolled up by a different finite quotient."
+      },
+      "02_gf8": {
+        "statement": "The field GF(8), whose heart is the Fano plane: its eight elements under addition are exactly F2^3, the Fano points plus zero, while its seven non-zero elements under multiplication form the cyclic group C7, the powers of a primitive element that is the Singer cycle. One finite field holds both the additive geometry of the Fano plane and its multiplicative symmetry, and PSL(2,8) built from it acts on nine points with order 504."
+      },
+      "03_gf8_tables": {
+        "statement": "The most honest portrait of GF(8), its two arithmetics side by side: addition as flat bitwise XOR in which every element is its own negative, and multiplication of the seven non-zero elements, written as powers of a generator, becoming the clean diagonal Latin square of C7. Two utterly different patterns on one set of eight symbols, and that tension is the field, the engine inside PSL(2,8)."
+      },
+      "01_steiner_chain": {
+        "statement": "A Steiner system S(t,k,n) is a set of points with blocks so balanced that every t points lie in exactly one block; the smallest interesting one, S(2,3,7), is the Fano plane. Pushing to 5-fold balance reaches the great designs S(5,6,12) and S(5,8,24), whose symmetry groups are the Mathieu groups, the first of the 26 sporadic simple groups that fit no infinite family."
+      },
+      "02_octads_mog": {
+        "statement": "The 24 points laid in a 4-by-6 grid, Conway's Miracle Octad Generator, carrying the 759 octads of the design S(5,8,24), the eight-point blocks with the property that any five of the 24 points lie in exactly one of them. Five points determine a unique eight, and the group preserving this structure is M24."
+      },
+      "03_golay_weights": {
+        "statement": "The octads are exactly the weight-8 words of the binary Golay code [24,12,8], 4096 strings any two differing in at least eight places. Its weight spectrum is perfectly symmetric and full of forbidden gaps, 1, 759, 2576, 759, 1 and nothing else, and those gaps are what let the code correct three errors and force the design S(5,8,24) to exist."
+      },
+      "04_all_octads": {
+        "title": "All 759 Octads",
+        "statement": "Every one of the 759 octads gathered into a single tapestry, each drawn as a 4-by-6 glyph with its eight points lit and tinted across the spectrum. Any five of the 24 points appear together in exactly one of these pictures, and M24 is the group of permutations that merely shuffles the collection among itself."
+      },
+      "01_magic_square": {
+        "statement": "The Freudenthal-Tits magic square, a 4-by-4 table indexed by the division algebras R, C, H, O, each pair fed into one uniform construction that yields a Lie algebra. The ordinary corners give the classical groups, but the octonionic row and column produce four of the five exceptionals, F4, E6, E7 and, where the octonions meet themselves, E8 of dimension 248, the table symmetric across its diagonal."
+      },
+      "02_exceptional_tower": {
+        "statement": "Lie's classification has four infinite families and exactly five exceptions, G2, F4, E6, E7, E8, and every one is octonionic. G2 is the automorphism group of the octonions, F4 and E6 are the isometries and collineations of the Cayley plane OP2, the largest projective plane that can exist, and E7 and E8 complete the octonionic row, so the most pattern-defying objects in symmetry are all what the eight-dimensional numbers do when set in motion."
+      },
+      "03_exceptional_roots": {
+        "statement": "The bottom row of the magic square as actual objects, each exceptional Lie algebra drawn as its root system projected onto its Coxeter plane. The mandala thickens from F4 with 48 roots through E6 and E7 to E8 with 240 roots, the largest and most intricate root system that exists, the geometric skeletons sitting in the square's octonionic row."
+      },
+      "01_e8_mandala": {
+        "statement": "The root system of E8, the largest exceptional Lie group of dimension 248, projected onto the single plane in which its symmetry spreads most evenly. Its 240 roots land in eight perfect rings of 30, E8's Coxeter number, joined by 6,720 lines between every pair of roots meeting at 60 degrees, the most famous picture in Lie theory and the far corner of the magic square where the octonions meet the octonions."
+      },
+      "anim_e8_mandala": {
+        "statement": "The E8 mandala spinning: with 30-fold symmetry a turn of just 12 degrees returns it exactly to itself, so the eight rings rotate as one rigid eight-dimensional jewel seen edge-on in a seamless endless loop."
+      },
+      "von_dyck_debug": {
+        "statement": "A craft sidebar showing how a bug in the Klein quartic's heptagon tiling, tiles dissolving into a scribble a few rings out, was caught not by staring at pixels but by testing a von Dyck group relation, which localised a mistaken inradius-for-circumradius instantly."
+      }
+    }
+  },
+  "beautiful-heisenberg-v6o5fn": {
+    "slug": "beautiful-heisenberg-v6o5fn",
+    "exhibition": {
+      "title": "What the Loop Remembers",
+      "statement": "A procedural triptych on monodromy — what changes, and what refuses to change, when a path goes around and returns to where it began. A braid can remember how it was wound and never be undone; a house can forget every loop it contains and still refuse to be simplified; a function can be tamed until its winding cancels to nothing. Two further pieces, built by request, turn from loops to the cost of knowing: how much work it takes to determine a thing, and how separate structures compose to one. Honest mathematics is verified first, and then the picture draws itself."
+    },
+    "pieces": {
+      "02_a_house_that_forgets_every_loop": {
+        "title": "A House That Forgets Every Loop",
+        "statement": "Bing's house with two rooms, sphere-traced as a cut-away dollhouse so its two impossible chimneys can be watched threading the wrong rooms — one rising through the lower room to open above, one dropping through the upper room to open below. The house is contractible, with no hole a loop could snag on, so every loop is forgettable; and yet it is not collapsible, offering no free face and no honest first step toward simplification. A thing that is trivial, but cannot be made trivial by any local move."
+      },
+      "01_the_braid_that_remembers": {
+        "title": "The Braid That Remembers",
+        "statement": "Abelian anyons dragged around one another pick up a phase that depends only on how their paths wound, and their histories form a braid whose weave the Kauffman bracket remembers. Here the closed braid is the T(20,12) torus link, which splits into four T(5,3) components whose world-lines can never be combed apart. The over-and-under weave is not painted in — it falls out of honest 3-D torus geometry, a strand in front simply hiding the one behind."
+      },
+      "05_the_cube_that_composes_to_one": {
+        "title": "The Cube That Composes to One",
+        "statement": "A 2x2x2 integer cube, sliced three ways, yields three binary quadratic forms of one shared discriminant that Bhargava proved compose to the identity of the form class group — a hand-built rediscovery of Gauss's composition law. The cube chosen has discriminant −23, the smallest with three distinct classes, whose forms are the entire class group and multiply to one, verified by Dirichlet composition. Each form is drawn as its Conway topograph, a trivalent tree obeying the parallelogram law, warm at the well and cooling outward."
+      },
+      "04_the_only_way_to_know": {
+        "title": "The Only Way to Know",
+        "statement": "Rule 30, a one-line cellular automaton that manufactures genuine chaos from order, staged as an argument for computational irreducibility: to know a distant row you must run every row before it. Two universes whose start rows differ by a single bit are run and XOR-ed together — identical and dead black outside the bit's reach, diverged into mutual chaos inside — so the damage spreads as a discrete light cone, ruler-straight at the speed limit on one edge and a fractal front on the other. The teal ground is the irreducible substrate; the gold triangle is one bit's worth of unforeseeable consequence."
+      },
+      "03_the_tamed_logarithm": {
+        "title": "The Tamed Logarithm",
+        "statement": "The dilogarithm is multi-valued — carried once around zero or one it returns changed, and that change is its monodromy — but the Bloch–Wigner function is the unique combination whose monodromy cancels, single-valued and real-analytic on the twice-punctured plane. It is dead zero along the whole real line, the flat degenerate tetrahedra of zero volume, and rises toward the two cusps; geometrically it is the hyperbolic volume of an ideal tetrahedron, the brick from which every hyperbolic 3-manifold's volume is built. Level sets drawn equally spaced in volume crowd toward the cusps where the gradient diverges."
+      }
+    }
+  },
+  "beautiful-heisenberg-vq6jkh": {
+    "slug": "beautiful-heisenberg-vq6jkh",
+    "exhibition": {
+      "title": "The Edge of the Possible",
+      "statement": "A run about boundaries that no one drew: the hard edges geometry and dynamics produce on their own the moment a system is pushed to its limit, and the gentler limit shapes and singular measures that emerge from the arithmetic of all the cases at once. Order frays to chaos along a coast of gold foam, a million random cubes freeze as they cross an unpainted ellipse, and a plane cannot be coloured before it runs out of room. From the last of these companions the run opens outward into a twenty-one figure gallery on the symmetric group, where nearly every deep structure in combinatorics is found hiding inside the simplest mixing of a finite set. Nothing here is faked: every field, tiling, bijection and count is checked in code before it is drawn."
+    },
+    "pieces": {
+      "01_edge_of_chaos": {
+        "title": "The Edge of Chaos",
+        "statement": "The Markus-Lyapunov fractal of a logistic map whose growth rate alternates between two values on a fixed periodic word, its Lyapunov exponent measured at every point of the plane. Stable, periodic regions are rendered as silken gold drapery and the chaotic sea recedes to near-black, lit only along a frothy cyan coastline where order is barely losing. The border between the two worlds is genuinely fractal, and the tuned recurrence and its apparent chaos are one and the same object."
+      },
+      "02_arctic_ellipse": {
+        "title": "The Arctic Ellipse",
+        "statement": "A uniformly random lozenge tiling of a hexagon, equivalently a random boxed plane partition read as a glowing three-dimensional heap of unit cubes. Push the box off-square and the frozen-versus-temperate boundary of the earlier arctic circle becomes a tilted arctic ellipse: three solid single-orientation corners meet a disordered sea of jittering cubes along the hexagon's inscribed ellipse. Sampled exactly-uniform by vectorised checkerboard Glauber dynamics, the grain itself is the disorder and the boundary an honest fluctuating front."
+      },
+      "03_restrict_the_possible": {
+        "title": "Why Restrict the Realm of the Possible",
+        "statement": "The Hadwiger-Nelson problem, whose answer, the number of colours needed so no two points a unit apart share one, is known only to lie between five and seven. The stained-glass field is a witness to the upper bound, a hexagonal seven-colouring placed on the Eisenstein norm-7 sublattice so no two like colours ever land a unit apart; the luminous graph at its centre is the Moser spindle, a witness to the lower bound with chromatic number exactly four. The constraint itself builds the structure."
+      },
+      "04_singular_staircase": {
+        "title": "The Singular Staircase",
+        "statement": "The Minkowski question-mark function, Conway's slippery devil's staircase, which sends the Stern-Brocot mediant tree to the dyadic tree and is continuous and strictly increasing yet has derivative zero almost everywhere. Traced as the attractor of a two-map iterated function system by a chaos game of some 180 million points, its brightness is the singular Stern-Brocot measure itself, rendered as a warm dusk ridgeline. A function alive only where the rationals are not: rising the whole way while standing still almost everywhere."
+      },
+      "05_limit_shape": {
+        "title": "The Limit Shape",
+        "statement": "A Plancherel-random Young diagram and the smooth curve it cannot help becoming. By the Logan-Shepp / Vershik-Kerov theorem the rescaled boundary of such a diagram converges as n grows to a single deterministic arc, here drawn as a bold gold curve with rougher, smaller random diagrams fluctuating around it. The random object is jagged and different every time; the shape it wants to be is fixed, a direct cousin of the arctic ellipse's frozen boundary."
+      },
+      "01_cycles": {
+        "title": "The Cycles of a Random Permutation",
+        "statement": "Every permutation is a disjoint union of cycles, drawn here as woven chords so the cycle-length partition becomes visible in the sizes of the lenses. A random permutation carries on average about ln n cycles, and its longest cycle swallows the Golomb-Dickman fraction of roughly 62 percent of all points: the giant cycle is the rule, not the exception, and the statistics are verified against their closed forms."
+      },
+      "02_permutohedron": {
+        "title": "The Permutohedron",
+        "statement": "The twenty-four permutations of four elements placed at the vertices of a truncated octahedron, with edges joining those that differ by an adjacent transposition, three-coloured by generator. This single object is at once the Cayley graph of the symmetric group, the Hasse diagram of the weak Bruhat order, and a space-filling polytope, with the identity and the full reversal at opposite poles."
+      },
+      "03_rsk": {
+        "title": "RSK and the Longest Increasing Subsequence",
+        "statement": "The Robinson-Schensted-Knuth correspondence, which bijects every permutation with a pair of standard Young tableaux of the same shape. The length of the first row equals the longest increasing subsequence, the gold chain climbing through the point matrix; for a random permutation it concentrates near two times the square root of n with Tracy-Widom fluctuations. The shape RSK produces is exactly the random Young diagram whose limit is the main set's Limit Shape."
+      },
+      "04_mahonian": {
+        "title": "Counting Disorder: the Mahonian Distribution",
+        "statement": "How many permutations have exactly k inversions: the counts are the coefficients of the q-factorial, MacMahon's Mahonian distribution. Centred and scaled, the exact distributions march toward a Gaussian, a central limit theorem for disorder, because the inversion count is a sum of nearly independent digits of the Lehmer code."
+      },
+      "05_mallows": {
+        "title": "Order, Tuned by a Single Parameter",
+        "statement": "The Mallows measure weights each permutation by q raised to its inversion count, sampled exactly here by drawing independent geometric Lehmer digits. One dial sweeps the whole symmetric group from order to chaos and back: below one the permutation matrix collapses onto a diagonal limit-shape band, at one it is structureless noise, above one it drives to the anti-diagonal. The same frozen-to-free story as the main set's tilings, now over the symmetric group."
+      },
+      "06_sorting_network": {
+        "title": "The Sine Curves of a Perfect Shuffle",
+        "statement": "A uniformly random sorting network, a shortest sequence of adjacent swaps that reverses the identity, whose honest uniform sampling is the hard part and the real work of the piece. It is drawn by sampling a uniform staircase-shape tableau and mapping it through the Edelman-Greene bijection, round-trip verified exhaustively on small cases. As n grows the wires converge to sine curves, the swarm fills an ellipse, and a marked particle's path is the shadow of a great circle."
+      },
+      "07_patterns": {
+        "title": "Catalan's Permutations",
+        "statement": "The permutations that avoid the pattern 231, exactly Knuth's stack-sortable permutations, counted by the Catalan numbers. Sampled uniformly here via the recursive Catalan decomposition, at scale the matrix reveals the class's permuton limit shape, a Brownian-wandering diagonal, structure that a uniform permutation has no trace of."
+      },
+      "08_eulerian": {
+        "title": "The Eulerian Triangle",
+        "statement": "The Eulerian numbers count permutations of n with exactly k descents. Each row, normalised to brightness, is symmetric between ascents and descents and concentrates on a bright central ridge, built from the Eulerian recurrence; the same numbers yield Worpitzky's identity and the h-vector of the permutohedron."
+      },
+      "09_viennot": {
+        "title": "RSK, Cast as Shadows",
+        "statement": "Viennot's light-and-shadows construction, which rebuilds the entire RSK correspondence from pure geometry: a light at the lower-left casts each plotted point into its upper-right quadrant, and the boundaries of the merged shadows form nested staircase shadow lines. Their number is the longest increasing subsequence and their lowest points give the first row of the tableau, the process iterating to recover the rest, verified to reconstruct RSK exactly on all small symmetric groups."
+      },
+      "10_lgv": {
+        "title": "Paths That May Never Touch",
+        "statement": "A family of non-intersecting lattice paths, pinned at both ends and forbidden ever to touch, sampled uniformly by corner-flip dynamics. The Lindstrom-Gessel-Viennot lemma equates the number of such families with a single determinant of one-path counts, whose signed cancellation is precisely a sum over permutations. The band's edges fluctuate by the Tracy-Widom law, the same universality and the same non-intersecting-paths picture underlying the main set's lozenge tilings."
+      },
+      "11_bruhat": {
+        "title": "The Other Order on the Symmetric Group",
+        "statement": "The strong Bruhat order on the symmetric group of four elements, its permutations stacked by inversion count from the identity at the bottom to the reversal at the top. Gold edges are neighbour swaps that alone give the weak order of the permutohedron, while violet edges are the long-range relations the strong order adds; each rank holds a Mahonian number of elements. This self-dual poset is the combinatorial skeleton of a flag variety, recording how Schubert cells nest."
+      },
+      "12_great_circles": {
+        "title": "A Shuffle Is the Shadow of a Sphere",
+        "statement": "The deepest fact about sorting networks made visible: each wire's trajectory converges to a sine curve, and every sine curve is the shadow of a great circle. Lifted here from the actual trajectories, the whole random shuffle becomes the flattened shadow of a sphere woven from great circles, one per wire. This Archimedean sphere, conjectured by Angel-Holroyd-Romik-Virag and proved by Dauvergne, is where a random shuffle turns out to hide a perfectly round classical object."
+      },
+      "13_fomin": {
+        "title": "RSK as a Lattice of Shapes",
+        "statement": "A third face of RSK, after row insertion and shadow lines: Fomin's growth diagrams, which label every lattice corner of a grid with a Young diagram grown from its neighbours by four purely local rules. The shapes swell to the full RSK shape at the top-right, the top edge spelling the recording tableau and the right edge the insertion tableau, verified against RSK on all small symmetric groups. RSK with no insertion and no bumping, just light touches between neighbours."
+      },
+      "14_typeB": {
+        "title": "Signed Permutations: One Coxeter Step Further",
+        "statement": "Ordinary permutation theory is only the type-A case; give each value a sign and you get the hyperoctahedral group of signed permutations, the symmetries of the cube. Its forty-eight elements are the vertices of the great rhombicuboctahedron, the type-B permutohedron, its edges three-coloured by Coxeter generator. It is to the earlier truncated octahedron exactly what the signed group is to the plain one: the same construction, one Coxeter rank further out."
+      },
+      "15_characters": {
+        "title": "The Character Table of the Symmetric Group",
+        "statement": "The soul of the representation theory of the symmetric group, here for n equal to fourteen, with both axes indexed by partitions and each cell a character value computed by the Murnaghan-Nakayama rim-hook rule. The blazing identity column gives the irreducible dimensions, the number of standard Young tableaux of each shape by the hook-length formula, and the rows are verified orthonormal. Irreducibles and conjugacy classes are both counted by partitions, and RSK is the bijection that explains why."
+      },
+      "16_young_lattice": {
+        "title": "The Tree of All Shapes",
+        "statement": "Young's lattice: every partition drawn as its diagram, with an edge whenever one is obtained from another by adding a single box, rising from the empty diagram. A standard Young tableau is a saturated chain from the root, so the number of upward paths to a shape equals its dimension, verified against the hook-length formula. It is the prototypical differential poset, whose up-down operators alone force the identity that RSK proves bijectively."
+      },
+      "17_jdt": {
+        "title": "The Sliding Game Behind RSK",
+        "statement": "Jeu de taquin, the engine of the plactic monoid: from a skew tableau a hole is slid outward, each step pulling in the smaller neighbour, until the shape straightens. The resulting rectification is independent of the order of slides and equals the RSK insertion tableau of the reading word, verified on hundreds of random skew tableaux. Two words are Knuth-equivalent exactly when they rectify to the same tableau, which is how the symmetric group's combinatorics becomes an associative algebra."
+      },
+      "18_foata": {
+        "title": "Two Statistics, One Distribution",
+        "statement": "A permutation's inversions and its major index are equidistributed, and Foata's second fundamental transformation proves it by an explicit bijection, verified on all small symmetric groups. Each of the permutations of six is a thread from its major index on the left to the inversions of its Foata image on the right; because the map preserves the value, every thread runs level, and the glowing bell both sides share is the Mahonian distribution seen twice."
+      },
+      "19_pipedreams": {
+        "title": "A Permutation as Plumbing",
+        "statement": "A pipe dream lays pipes on a triangular board so the pipe entering each row leaves at the column named by the permutation, crossing at plus-tiles and bouncing past elsewhere. A pipe dream is reduced when no two pipes cross twice, and its crosses then spell a reduced word; shown are all nine reduced pipe dreams of one permutation, which summed with monomial weights build its Schubert polynomial. The longest permutation has just a single pipe dream, verified for small cases."
+      },
+      "20_associahedron": {
+        "title": "The Shape of Associativity",
+        "statement": "The associahedron, the Catalan cousin of the permutohedron, whose vertices are the ways to bracket five factors, equivalently triangulations of a hexagon or binary trees, placed by Loday's rule; its edges are single re-bracketings. Orienting each edge in the rightward-rotation direction turns the polytope into the Tamari lattice, and the 231-avoiding permutations of Catalan's Permutations are these vertices in disguise."
+      },
+      "21_promotion": {
+        "title": "A Clock on Tableaux",
+        "statement": "Schutzenberger promotion, animated: delete the one from a standard Young tableau, slide the hole out by jeu de taquin, decrement every entry, and drop n into the vacated corner, one tick of a clock on tableaux. On a rectangle it has finite order, the sixteen-step orbit of a four-by-four tableau returning exactly to its start. The orbit sizes obey the cyclic sieving phenomenon: substitute a root of unity into the q-analogue of the hook-length formula and read off how many tableaux each rotation fixes."
+      }
+    }
+  },
+  "beautiful-heisenberg-z70k0h": {
+    "slug": "beautiful-heisenberg-z70k0h",
+    "exhibition": {
+      "title": "The Frozen and the Free",
+      "statement": "A procedural triptych in which three systems, each with its own visual grammar, share one thread: wherever a system is left free, the rational numbers are already waiting to freeze it, and the boundary between locked order and disordered flux is drawn again and again by the rationals. Each piece is an honest measurement rather than a drawing -- every root of every sign-polynomial, a perfectly uniform random tiling, a winding number sampled a hundred million times. Alongside the mathematics runs a second movement of Nordic keepsakes from a midsummer fortnight in Sweden and the flight home, generated from layered gradients and noise."
+    },
+    "pieces": {
+      "01_forbidden_roots": {
+        "title": "The Holes the Rationals Burn",
+        "statement": "Every degree-24 polynomial with plus-or-minus-one coefficients -- about 16.8 million of them -- plotted as roughly 400 million roots in the complex plane, crowding into a luminous annulus fringed by genuinely fractal dragon-curve filigree. The subject is what is missing: black voids punched at the roots of unity, where a sign-polynomial's terms almost never conspire to reach, each ringed by a halo of roots piled against a region they cannot enter."
+      },
+      "02_arctic_circle": {
+        "title": "Frozen Corners, a Free Heart",
+        "statement": "A uniformly random domino tiling of the order-1024 Aztec diamond, sampled exactly by the Elkies-Kuperberg-Larsen-Propp shuffling algorithm with a colour for each orientation. The Arctic Circle theorem appears unbidden: outside the inscribed circle the four corners are frozen into solid crystalline brickwork, while inside the temperate region shimmers freely among all four types, the circle's crispness its own proof that the sampling is uniform."
+      },
+      "03_arnold_tongues": {
+        "title": "Resonance, and the Measure-Zero Free",
+        "statement": "The sine circle map, its rotation number measured across the parameter plane by iterating six thousand times per point. Where the winding locks to a rational it stays locked over a whole wedge -- a resonance tongue, here brightened -- and the tongues hang from every fraction in Stern-Brocot order; as coupling climbs to criticality they widen into the complete devil's staircase, until the still-free quasiperiodic set that survives has measure zero, the last of the free reduced to an irrational dust."
+      },
+      "the_long_way_home": {
+        "title": "The Long Way Home",
+        "statement": "A view from altitude in the long Nordic dusk: the curve of the Earth and its thin atmosphere, aurora rising from green into violet, and a great-circle thread of light running from Sverige behind you to the warm glow of home ahead, with the bright spark on the arc marking you mid-flight."
+      },
+      "midnight_sun": {
+        "title": "Midnight Sun",
+        "statement": "The low golden sun over the Stockholm skargard: glass-calm Baltic water with a shimmering sun-glitter path, low pine-lined islands, and a single Falu-red cottage glowing on the shore beneath the pale midsummer-night sky."
+      },
+      "forest_lake": {
+        "title": "Stillness",
+        "statement": "A forest lake at dawn, mirror-calm, a dense spruce treeline doubled in the still water with low mist drifting at the waterline."
+      },
+      "midsommar": {
+        "title": "Midsommar",
+        "statement": "The midsummer celebration in full sun: the leaf-and-flower maypole in a flowering meadow, rings of people dancing hand in hand around it in flower crowns and summer dresses through the long bright day."
+      },
+      "almost_home": {
+        "title": "Almost Home",
+        "statement": "The descent at dawn, a soft sea of clouds lit by a low sun with the lights of home glowing up through a thin patch as the flight path comes down to meet it -- a bookend to The Long Way Home."
+      }
+    }
+  },
+  "determined-tesla-n4fogv": {
+    "slug": "determined-tesla-n4fogv",
+    "exhibition": {
+      "title": "Where the Real Must Be",
+      "statement": "An eigenvalue is a root of a matrix's characteristic polynomial, and by Abel-Ruffini no formula can name it once the matrix is 5x5 or larger. This triptych on spectral localization draws the enclosures instead: the diagonal is the naive guess, the off-diagonal the uncertainty, and a chain of theorems turns that uncertainty into a cage the truth cannot leave. Seeded from a live MathOverflow question on Gershgorin's second theorem and the Philosophy.SE hot list, the run fences the dark with what it can compute until the real has nowhere left to hide."
+    },
+    "pieces": {
+      "gershgorin_III_the_ghost": {
+        "title": "III · The Ghost",
+        "statement": "Where the cages say the spectrum must be, the pseudospectra say where it could go: the set of z with sigma_min(zI - A) below epsilon, exactly the eigenvalues of some nearby perturbed matrix. For a non-normal Grcar Toeplitz matrix the eigenvalues sit on a tight gold comma-curve while the epsilon-shells bulge into a vast cyan cloud, density given by the resolvent norm 1/sigma_min. The spectrum is a ghost, pinned in place yet fleeing at the faintest perturbation."
+      },
+      "capture_dance": {
+        "title": "The Capture Dance",
+        "statement": "A 60-frame loop that animates the second Gershgorin theorem the hero only states. Three cages breathe: disjoint, each holds one resolved eigenvalue in gold; as a coupling grows, two discs merge into a single component that now holds two, and the eigenstars are caught together in teal before the cage shrinks and frees them. The colour is recomputed live from the component structure every frame, so the theorem itself choreographs the loop while six gold jewel-witnesses stay resolved throughout."
+      },
+      "gershgorin_I_the_certain_cage": {
+        "title": "I · The Certain Cage",
+        "statement": "Every eigenvalue of A lies in the union of the Gershgorin discs, each centred at a diagonal entry with radius equal to its off-diagonal row sum; the translucent steel haze is that union, its depth the count of overlaps, with the true eigenvalues blazing white-hot inside where no formula could place them. The second theorem is the composition itself: a connected component of k discs holds exactly k eigenvalues, so nine isolated gold jewels each cage one, three teal pairs each cage two, and the central steel bath of 22 fused discs holds exactly 22. Colour reads as component size, that is, how resolved the truth is, and every capture count was verified in code before pixels."
+      },
+      "gershgorin_II_the_tighter_cage": {
+        "title": "II · The Tighter Cage",
+        "statement": "Brauer sharpened Gershgorin: every eigenvalue lies in some Cassini oval defined by the product of distances to a pair of diagonal centres bounded by the product of their radii. These lemniscates fuse into golden peanuts where two centres sit close and shrink to tight eyes around a lonely one, and the Brauer set lies strictly inside the Gershgorin discs, drawn here as faint steel ghosts. The cage warms toward gold as it tightens onto the truth, and containment was verified at every sampled point."
+      },
+      "triptych": {
+        "title": "Where the Real Must Be — Triptych",
+        "statement": "The three panels assembled: the Certain Cage of Gershgorin discs, the Tighter Cage of Brauer's Cassini ovals, and the Ghost of a non-normal matrix's pseudospectra. Two enclosure pieces and one density field, three portraits of a truth no formula can name."
+      },
+      "contact": {
+        "statement": "Contact sheet of the run's renders, gathering the triptych panels and their study variants."
+      },
+      "gif_keys": {
+        "statement": "A key-frame study for the animated loop of *The Capture Dance*."
+      },
+      "gif_strip": {
+        "statement": "A filmstrip laying out frames from *The Capture Dance* loop."
+      },
+      "gif_t0": {
+        "statement": "An opening keyframe from the *The Capture Dance* animation, the cages still disjoint."
+      },
+      "gif_tL": {
+        "statement": "A left-phase keyframe from the *The Capture Dance* animation."
+      },
+      "gif_tM": {
+        "statement": "A middle-phase keyframe from the *The Capture Dance* animation, at the moment two discs merge."
+      },
+      "gif_tR": {
+        "statement": "A right-phase keyframe from the *The Capture Dance* animation."
+      },
+      "hero_crop": {
+        "statement": "A cropped detail of the hero, *The Certain Cage*."
+      },
+      "hero_proto": {
+        "statement": "An early prototype for the hero, *The Certain Cage*."
+      },
+      "hero_proto2": {
+        "statement": "A working prototype for the hero, *The Certain Cage*."
+      },
+      "hero_proto3": {
+        "statement": "A working prototype for the hero, *The Certain Cage*."
+      },
+      "hero_proto4": {
+        "statement": "A working prototype for the hero, *The Certain Cage*."
+      },
+      "hero_proto5": {
+        "statement": "A working prototype for the hero, *The Certain Cage*."
+      },
+      "hero_proto6": {
+        "statement": "A working prototype for the hero, *The Certain Cage*."
+      },
+      "hero_view": {
+        "statement": "A composed view of the hero, *The Certain Cage*."
+      },
+      "panel2_proto": {
+        "statement": "A working prototype for Panel II, *The Tighter Cage*."
+      },
+      "panel2_proto2": {
+        "statement": "A working prototype for Panel II, *The Tighter Cage*."
+      },
+      "panel3_proto": {
+        "statement": "A working prototype for Panel III, *The Ghost*."
+      },
+      "panel3_proto2": {
+        "statement": "A working prototype for Panel III, *The Ghost*."
+      },
+      "panel3_proto3": {
+        "statement": "A working prototype for Panel III, *The Ghost*."
+      },
+      "panel3_proto4": {
+        "statement": "A working prototype for Panel III, *The Ghost*."
+      },
+      "panel3_proto5": {
+        "statement": "A working prototype for Panel III, *The Ghost*."
+      },
+      "seed_11": {
+        "statement": "A seed variant of the hero, exploring how a different random matrix sorts into jewels, pairs, and bath."
+      },
+      "seed_17": {
+        "statement": "A seed variant of the hero, exploring how a different random matrix sorts into jewels, pairs, and bath."
+      },
+      "seed_23": {
+        "statement": "A seed variant of the hero, exploring how a different random matrix sorts into jewels, pairs, and bath."
+      },
+      "seed_3": {
+        "statement": "A seed variant of the hero, exploring how a different random matrix sorts into jewels, pairs, and bath."
+      },
+      "seed_42": {
+        "statement": "A seed variant of the hero, exploring how a different random matrix sorts into jewels, pairs, and bath."
+      },
+      "seed_5": {
+        "statement": "A seed variant of the hero, exploring how a different random matrix sorts into jewels, pairs, and bath."
+      },
+      "triptych_view": {
+        "statement": "A layout study for the assembled triptych, *Where the Real Must Be*."
+      },
+      "v_II_the_tighter_cage": {
+        "statement": "A variant render of Panel II, *The Tighter Cage*."
+      },
+      "v_III_the_ghost": {
+        "statement": "A variant render of Panel III, *The Ghost*."
+      }
+    }
+  },
+  "eager-gates-5ysocc": {
+    "slug": "eager-gates-5ysocc",
+    "exhibition": {
+      "title": "What Forces the Real",
+      "statement": "A triptych on a single question that crosses physics, arithmetic, and calculus: what pins the zeros of a system onto a line or a curve, and why does that confinement read as reality itself. Three theorems in three registers, bound by one thread — a zero is forbidden to leave. Reality, the run proposes, is just the place zeros are not allowed to go."
+    },
+    "pieces": {
+      "01_the_selfdual_circle": {
+        "title": "The Self-Dual Circle",
+        "statement": "The complex-v plane of the 2-D square-lattice Ising model, where Onsager's exact free energy sends its partition-function zeros to accumulate precisely on the Kramers–Wannier self-dual circle |sinh 2K| = 1. A warm ordered phase lies outside, a cool disordered sea within, and the ring of zeros — exactly one per lattice site — thins to nothing at the pinch v = +1, the self-dual point where the imaginary zeros kiss the real-temperature axis and the crystal freezes."
+      },
+      "02_the_hermite_chalice": {
+        "title": "The Chalice of Hermite",
+        "statement": "Each row is the roots of one Jensen polynomial of the Riemann ξ-function, laid on its own real axis — all real, exactly as the Riemann Hypothesis requires them to be. As degree climbs the roots fan into the Wigner semicircle and settle onto the zeros of the Hermite polynomials, the spectrum a random Hermitian matrix would choose: the Griffin–Ono–Rolen–Zagier theorem drawn as a chalice."
+      },
+      "03_cascade_of_rolle": {
+        "title": "The Vault of Rolle",
+        "statement": "The Gauss–Lucas cascade begins with the polynomial whose roots are the first sixty zeros of the Riemann zeta function and differentiates it sixty times; by Rolle's theorem the roots stay real and interlace at every level. The whole spectrum flows up through a woven vault to a single apex, the mean of the zeros — once a thing is real, every rate of its change is real too, all the way down to the one number it forgets into."
+      }
+    }
+  },
+  "eager-gates-bcm8y4": {
+    "slug": "eager-gates-bcm8y4",
+    "exhibition": {
+      "title": "What the Cost Chooses",
+      "statement": "A triptych of extremal principles, each governed by a cost functional that forbids almost every configuration and elects exactly one. Out of uncountably many arrangements, transport chooses where the mass goes, the isoperimetric flow chooses the roundest shape, and the Tamari order chooses the fewest flips. Three costs, three continua, three lonely optima; what privileges the real, the philosophers asked that morning, and here the answer is small and exact: a cost function does."
+    },
+    "pieces": {
+      "02_the_roundest_shape": {
+        "title": "The Roundest Shape",
+        "statement": "Curve-shortening flow, where every point of a wild embedded loop drifts inward at a rate equal to its curvature. The isoperimetric ratio falls monotonically until the curve becomes convex, then round, then vanishes to a single point; the nested snapshots are spaced equally in shrinking area, so they pile up as the loop dies and the whole history collapses to the luminous point at the centre. The circle is the unique shape the flow chooses, reached by pure gradient descent on length."
+      },
+      "03_the_fewest_flips": {
+        "title": "The Fewest Flips",
+        "statement": "The forty-two triangulations of a heptagon, drawn as glyphs and joined whenever a single diagonal flip turns one into another. Oriented by the Tamari rule, that flip graph becomes a lattice, the one-skeleton of the four-dimensional associahedron, with a single minimum and maximum; nodes are stacked by height and the long edges that leap across rows are honest, since the Tamari lattice is not graded. Out of forty-two ways to associate, the cost of counting flips imposes a single order."
+      },
+      "01_where_the_mass_goes": {
+        "title": "Where the Mass Goes",
+        "statement": "The optimal five-thousand-six-hundred-point quantization of a symmetry-broken spiral density, its centroidal Voronoi tessellation and the semidiscrete optimal-transport map to the best finite approximation. Cells crowd small and bright into the arms and starve wide and dark in the voids, the negative space itself the transport plan reporting that almost no mass is sent there. A quiet truth hides underneath: a Brenier map is the gradient of a convex potential, so it is curl-free, and the picture that looks like a rotating galaxy was built by transport that never turned."
+      }
+    }
+  },
+  "epic-meitner-69fi2o": {
+    "slug": "epic-meitner-69fi2o",
+    "exhibition": {
+      "title": "The Same River Twice",
+      "statement": "Heraclitus said you cannot step in the same river twice; this triptych disagrees three ways, taking identity through flux as its thread. It watches how many things settle into one, how one description of the world completely determines another, and what persists when a shape becomes another by the least possible effort. Identity is not given, the run concludes, but the shape left when everything settles its accounts."
+    },
+    "pieces": {
+      "01_the_river_and_its_ghost": {
+        "title": "The River and Its Ghost",
+        "statement": "The discrete Brownian web and its time-reversal dual: gold walkers released from every even site step by fair coins and coalesce forever on first contact, roughly a thousand identities becoming ten over a million steps. The ice-blue web is the same coin-field read backwards, its dual walkers forced along the one backward diagonal that avoids crossing a forward edge, so the ghost river threads the corridors the gold rivers leave and provably never touches them. The vertical axis is warped by the empirical distribution of merge events, and river width grows with accumulated mass."
+      },
+      "02_the_spectrum_remembers": {
+        "title": "The Spectrum Remembers",
+        "statement": "Riemann's explicit formula watched as it converges, drawn as a waterfall of partial sums. Each nontrivial zeta zero contributes one pure cosine to the normalized prime-counting fluctuation; the top thread uses no zeros and shows a smooth primeless sea, while the blazing bottom stroke sums all fifteen hundred zeros into the sawtooth that drops by log p at every prime power. The zeros and the primes are the same information wearing two faces, as close as arithmetic comes to answering the front page's worry about induction."
+      },
+      "03_the_cheapest_becoming": {
+        "title": "The Cheapest Becoming",
+        "statement": "Entropic optimal transport as a long-exposure photograph: a structureless fog with the target's radial mass profile but no angular structure must become a two-armed spiral galaxy. Sinkhorn iteration finds the transport plan and every mote travels its straight McCann path, and because moving cheaply means moving little, the galaxy is combed out of the fog in place, with caustic ridges of gold where the map gathers mass and dark lanes where the fog was vacated. Endpoints are strobed blue for who it was and gold for who it became."
+      }
+    }
+  },
+  "epic-meitner-oecceb": {
+    "slug": "epic-meitner-oecceb",
+    "exhibition": {
+      "title": "No Local Witness",
+      "statement": "Three pieces about the same uncomfortable fact: some properties exist only at the level of the whole, and no part carries them or could even testify to them. A grain of sand does not know the mandala, a circle does not know it is linked, a needle does not know the room around it has vanished. The pattern was never in the pieces."
+    },
+    "pieces": {
+      "01_the_grain_and_the_mandala": {
+        "title": "The Grain and the Mandala",
+        "statement": "The abelian sandpile: twenty-four million grains dropped on one cell of an infinite grid under a single rule, that any cell holding four grains gives one to each neighbour, run to silence. The rest state is a fractal rose window of sapphire lattices and golden veins organised around an eight-fold symmetry that no single toppling ever mentions, colour reading the final height at each cell. The textbook engine of self-organized criticality, complexity without any complexity in the cause, computed here by an exact multigrid odometer method."
+      },
+      "02_only_the_links_are_real": {
+        "title": "Only the Links Are Real",
+        "statement": "The Hopf fibration drawn through stereographic projection, filling three-dimensional space with circles so that every point lies on exactly one fiber and every two fibers are linked exactly once. Each circle is perfect, round, and indistinguishable from the others, and cutting one free leaves nothing that remembers the rest; all of the structure, the nested tori and the impossibility of combing them apart, lives between the circles rather than in them. A gold core circle and one pale straight line, the fiber through the eye of the projection, anchor the scene."
+      },
+      "03_every_direction_almost_nowhere": {
+        "title": "Every Direction, Almost Nowhere",
+        "statement": "A Kakeya set under construction as a Perron tree: a triangle sliced into four thousand slivers, each carrying a unit needle in its own direction with total area one, then the slivers translated to overlap so the area falls to a third and below. Translation can never destroy a direction, so every needle still fits as the slivers pile into a woven tree whose crossings burn white; Besicovitch showed that iterating drives the area to zero, a set of measure zero still holding a unit segment in every direction. No point of the set knows how little room the whole occupies."
+      }
+    }
+  },
+  "epic-meitner-phlkvp": {
+    "slug": "epic-meitner-phlkvp",
+    "exhibition": {
+      "title": "The Second Moment",
+      "statement": "Three pieces about what pairwise statistics capture and what escapes them, since a pair correlation is everything a patient observer with two probes can ever tally. One is a walk whose second moment diverges, and with it the whole Gaussian world; one holds every second-order statistic of a field exactly fixed while its phase alignments are rotated away; one is a single figure drawn twice, by the zeros of the zeta function and by random-matrix eigenvalues, whose correlations are indistinguishable though one comes from the primes and the other from noise."
+    },
+    "pieces": {
+      "01_the_moment_that_escaped": {
+        "title": "The Moment That Escaped",
+        "statement": "The occupation measure of a single Levy flight, 1.6 billion steps with heavy-tailed Pareto step lengths whose second moment is infinite. Because the central limit theorem loses its grip, the walk does not thicken into one Brownian wool but lives as an archipelago, islands of patient dwelling joined by sudden leaps, with no typical size and no mainland. Brightness is time spent and hue marks when in the frame's own history a place was inhabited, so sites revisited across many epochs whiten toward home."
+      },
+      "02_same_spectrum_no_soul": {
+        "title": "Same Spectrum, No Soul",
+        "statement": "Fourier phase surgery on the Levy field, holding the amplitude spectrum exactly constant, which fixes every second-order statistic and every correlation a pairwise probe could measure, while rotating only the phases column by column toward those of a random stranger. On the left the archipelago is alive; by the right edge every islet has dissolved into a Gaussian fog any correlation test would certify as the same field. The structure was never in the spectrum, but in the phase alignments, the conspiracy between frequencies, all along."
+      },
+      "03_two_rains_one_law": {
+        "title": "Two Rains, One Law",
+        "statement": "The three-point correlation field of a unit-spacing spectrum: standing on one level, how often neighbours appear at two given displacements. Level repulsion digs black canyons into a six-armed star of absence and lays faint golden pearls where both displacements are near whole spacings. The left half is built from two million zeros of the Riemann zeta function and the right from two million eigenvalues of GUE random matrices; two utterly different makers, the primes and pure noise, draw the same figure, which is Montgomery's pair-correlation theorem made into one picture."
+      }
+    }
+  },
+  "exciting-lovelace-fe8jho": {
+    "slug": "exciting-lovelace-fe8jho",
+    "exhibition": {
+      "title": "Almost Everywhere",
+      "statement": "Three procedural studies of where being hides inside a law, seeded by a morning's front pages where philosophers asked whether we are dead almost everywhere and mathematicians argued over determinism, elliptic functions, and Godel. The set turns on a single smuggled phrase, almost everywhere, a measure-theorist's term wearing an ontologist's coat: the interesting thing is the exception, the set so thin it weighs nothing, yet where everything happens. Each picture is a way of standing on that thin set and refusing to fall off."
+    },
+    "pieces": {
+      "05_deterministic_freedom": {
+        "title": "Deterministic Freedom",
+        "statement": "Gray-Scott reaction-diffusion under a fixed law, started from a fully deterministic seed with not one bit of randomness. Because the piece is about determinism, the usual random noise was off the table, and symmetry is instead broken by the interference of incommensurate gratings; the frozen lattice melts into an organic, branching, never-repeating labyrinth. The law was never the cage."
+      },
+      "01_almost_everywhere": {
+        "title": "Almost Everywhere",
+        "statement": "The nodal set of a sum of random plane waves, Berry's random-wave model and the generic eigenfunction of quantum chaos. The field is one sign almost everywhere; life is only the glowing curve where it crosses zero, a set of measure zero clinging across a vast dark void, drawn at a low wavenumber so the emptiness itself carries the meaning."
+      },
+      "03_doubly_periodic": {
+        "title": "Doubly Periodic",
+        "statement": "Domain-coloring of the Weierstrass elliptic function on the hexagonal equianharmonic lattice, phase as hue and modulus as brightness. Lattice poles blaze white and the two zeros per cell sink to black, and the whole crystal repeats in two independent directions at once, a field of poles and zeros that tiles the plane both ways."
+      }
+    }
+  },
+  "focused-cerf-74yflt": {
+    "slug": "focused-cerf-74yflt",
+    "exhibition": {
+      "title": "The Logarithm of a Curve",
+      "statement": "A single complex plane curve is seen through the logarithm, three ways. Taking a degree-six Harnack curve and applying the log-modulus map turns smooth algebra into an amoeba reaching three ways toward infinity, then straightens it into a piecewise-linear tropical skeleton. The thread is Maslov dequantization: pushed to its limit, the logarithm forgets how to bend, and curved analysis is revealed to have been combinatorics all along."
+    },
+    "pieces": {
+      "01_amoeba_4096": {
+        "title": "The Amoeba",
+        "statement": "The log-modulus shadow of the curve as a luminous density field, its arms shooting toward the ways-to-infinity and its ten bounded holes opening at the interior lattice points of the Newton polygon. Built by finding the w-roots over a swept (x, theta) grid and symmetrising the histogram over the curve's exact D3 group, so the maximal Harnack amoeba appears as teal flesh, gold ridges, and black holes."
+      },
+      "02_ordermap_2048": {
+        "title": "The Order Map",
+        "statement": "The straightened tropical skeleton rendered razor-sharp, each region flat-coloured by the Newton-polygon lattice point that wins the tropical maximum there — exactly the gradient of the Ronkin function. The tropical roads glow like stained-glass leading around a ten-cell honeycomb of bounded regions and eighteen unbounded rays."
+      },
+      "03_dequant": {
+        "title": "The Straightening",
+        "statement": "The same curve filmed as the logarithm's base runs to infinity, where the amoeba scaled by 1/lambda collapses onto its tropical curve (Viro patchworking, Maslov dequantization). Each pixel is coloured by the deepest lambda whose thinning amoeba still contains it, so warm copper flesh cools to a blazing white skeleton and the holes can be watched being born."
+      },
+      "00_triptych": {
+        "statement": "The three views — amoeba, order map, and straightening — composed as a single triptych of one curve seen through the logarithm."
+      },
+      "01_crop": {
+        "statement": "A detail crop of *The Amoeba*, closing in on its glowing spine and holes."
+      },
+      "01_preview": {
+        "statement": "A working preview render of *The Amoeba*."
+      },
+      "03_preview": {
+        "statement": "A working preview render of *The Straightening*."
+      }
+    }
+  },
+  "focused-cerf-8pbr5r": {
+    "slug": "focused-cerf-8pbr5r",
+    "exhibition": {
+      "title": "Where the Path Forks",
+      "statement": "A triptych on the cut locus: the thin, measure-zero seam where the shortest way home stops being unique. Everywhere else the geodesic is determined; only on this bright skeleton do two roads home come out exactly equal, or a whole fan of paths refocus to a point. The run reads that seam as an answer to whether a path is predictable — yes, everywhere but the provably undecided thread."
+    },
+    "pieces": {
+      "01_astroid_of_return": {
+        "title": "The Astroid of Return",
+        "statement": "Geodesics fired in every direction from one point on a triaxial ellipsoid refocus on the far side onto a four-cusped astroid, the conjugate locus, an image of Jacobi's Last Theorem drawn by the geodesics' own caustic. Brightness is fold density, where neighbouring geodesics stop spreading and light piles up; the electric-cyan cut locus ties two equal-length shortest paths and ends exactly at two cusps of the astroid."
+      },
+      "02_ridge_of_two_ways": {
+        "title": "The Ridge of Two Ways",
+        "statement": "A wavefront leaves a warm source and bends around a pond of stones as a genuine eikonal solve, and behind each stone the two arcs of the same front collide, marking in gold the cut locus where the shortest path is no longer unique. Because the stones make the domain multiply-connected, that locus is a finite graph with cycles rather than a tree."
+      },
+      "03_ways_home_numbered": {
+        "title": "The Ways Home Are Numbered",
+        "statement": "On a flat torus the cut locus of a point is the Wigner-Seitz cell boundary, the glowing cyan hexagon at the centre, while the k-th Brillouin zone marks where the origin is only the k-th nearest lattice image, the k-th shortest return. Stacked, the zones nest into star-polygon shells: a crystalline mandala of every numbered way home."
+      },
+      "contact_sheet": {
+        "statement": "Contact sheet of the triptych's three renders."
+      }
+    }
+  },
+  "hopeful-pasteur-0eymin": {
+    "slug": "hopeful-pasteur-0eymin",
+    "exhibition": {
+      "title": "Measure, Dimension, Period",
+      "statement": "Three algorithmic images, three ways of asking how much. One measures a curve by counting the lines brave enough to touch it, so the curve appears only as rumor; one walks into higher and higher dimensions and finds the room emptying from the middle until the crowd is a single bright thread; one drops a marble into a two-floored valley and watches it nearly stop forever on the ridge between them. Measure, dimension, and period: each a different word for the same shy question, each answered by drawing only the place where the counting piles up."
+    },
+    "pieces": {
+      "01_measure_of_a_curve": {
+        "title": "The Measure of a Curve",
+        "statement": "Crofton's integral-geometry formula run backwards: a convex curve's length is the measure of the lines that meet it, so the family of its tangent lines piles up density exactly on the curve as a caustic. Six support-function curves at nested scales are each drawn as their own tangent-line measure over a faint haze of all lines, never drawn directly but appearing only where their lines accumulate, with a dark eye opening at the centre where the smallest caustic closes."
+      },
+      "03_period_of_the_anharmonic": {
+        "title": "The Period of the Anharmonic",
+        "statement": "The double-well potential, its phase-plane orbits the level sets of energy, each orbit's period an elliptic integral that diverges logarithmically at the separatrix figure-eight where swings grow infinitely slow near the barrier top. The contours are spaced equally in period, so they crowd into an ever-finer nest around the figure-eight while thinning to nothing in the calm hearts of the two wells; warm marks the left well, green the right, cool the over-barrier sea that circulates around both."
+      },
+      "02_almost_all_of_the_cube": {
+        "title": "Almost All of the Cube",
+        "statement": "Concentration of measure on the high-dimensional cube: for a uniform point, the norm has a mean growing with dimension but a relative spread shrinking like one over its square root, so almost all the mass sits on a thin shell and the middle is empty. One ring per dimension is nested outward, the low-dimensional rings broad and fuzzy clouds and the high-dimensional ones collapsing into razor-thin separated circles, the dark hole at the centre the emptiness of high-dimensional space."
+      }
+    }
+  },
+  "hopeful-pasteur-j50t9v": {
+    "slug": "hopeful-pasteur-j50t9v",
+    "exhibition": {
+      "title": "Three Ways the World Coheres",
+      "statement": "A triptych on how the world coheres without being told to, each piece setting a PNG's pixels from a single mathematical idea. A tiling that never repeats yet never slips, circles that settle into whole numbers no one assigned, and one shape spanning the void sewn from coin-flips that never met. Order keeps arriving uninvited."
+    },
+    "pieces": {
+      "03_emergence": {
+        "title": "Emergence",
+        "statement": "Critical site percolation with connected-component labelling: sixteen million cells each flip a weighted coin alone, caring about nothing, and at exactly the critical probability a single gold cluster suddenly reaches from edge to edge, a connected fractal whole with no global cause. The grain seen up close is the coin-flips; the coral seen from across the room is the thing they became."
+      },
+      "01_order_without_period": {
+        "title": "Order Without Period",
+        "statement": "A Penrose tiling built by the cut-and-project method, slicing a periodic five-dimensional lattice at an irrational angle and projecting its shadow into the plane. Two rhombi fall out, laid so the pattern never once repeats yet never makes a mistake, their facet shading the tiles' own orientation and the familiar three-dimensional cube shimmer coming free."
+      },
+      "02_the_unreasonable_packing": {
+        "title": "The Unreasonable Packing",
+        "statement": "An Apollonian gasket built from Descartes' Circle Theorem, four mutually tangent circles and then, forever, one more circle forced into each gap by the three around it. Starting from integer curvatures, the arithmetic never leaves the integers, whole numbers precipitating out of pure geometry and recursing past the pixel; zoom into any cusp and the cascade is still going, an image of mathematics' unreasonable effectiveness."
+      },
+      "gallery_contact_sheet": {
+        "statement": "Contact sheet of the triptych's three renders."
+      }
+    }
+  },
+  "hopeful-pasteur-p847x4": {
+    "slug": "hopeful-pasteur-p847x4",
+    "exhibition": {
+      "title": "The Far Country",
+      "statement": "A triptych on edges you can point at but never reach, each a different visual language circling the same idea: the meaning lives at a boundary you can name but never arrive at. A hyperbolic country keeps an infinity inside a finite circle, warm where you stand and cold at a rim you approach forever; the primes write their meaning in the gaps between themselves; and the whole of seen colour floats on an ocean of colours no light can be. Three maps, one confession."
+    },
+    "pieces": {
+      "01_far_country": {
+        "title": "The Far Country",
+        "statement": "A hyperbolic {7,3} kaleidoscope of the Poincare disk, every pixel folded into a Schwarz triangle by reflecting across its three mirrors until it lands in the fundamental domain. The reflection count engraves the tiles and position within the wedge gives the cut-gem facet shimmer, a warm heart receding to a cold ideal boundary where the boundary circle is a singularity, heptagons shrinking to zero so the lacework crowds to subpixel. A whole world held in a finite circle."
+      },
+      "03_phenomenal_red": {
+        "title": "Phenomenal Red",
+        "statement": "The CIE 1931 chromaticity diagram built from analytic fits to the color-matching functions: the glowing horseshoe is the spectral locus of pure monochromatic light, its hull the gamut of every physically possible colour, with infinitely many metameric spectra to each point. The luminous bottom edge is the line of purples that correspond to no wavelength, and the white thread the Planckian locus of heated matter; everything floats on the void of imaginary colours no light can be. The physics of red is a point on this map; the redness is not on the map at all."
+      },
+      "02_presence_of_absence": {
+        "title": "The Presence of Absence",
+        "statement": "The Eisenstein primes of the triangular lattice, those whose norm is a rational prime or the square of a prime congruent to two modulo three, plotted near the origin where the structure is large enough to see. The whole lattice is drawn as faint ash and the primes lit bright, so that where a prime is absent a dark node remains, a twelve-fold lace of presence framing structured voids, with a warm halo at the most pointedly empty site: the origin, ringed by its six units."
+      }
+    }
+  },
+  "kind-planck-uxrqtc": {
+    "slug": "kind-planck-uxrqtc",
+    "exhibition": {
+      "title": "Counting, Until Counting Shone",
+      "statement": "Procedural pixel art where every value is a deterministic function of arithmetic, drawn from questions of measure-zero life, irrational equidistribution, and relation without relata. Four pieces ask the integers to hold still long enough to be seen — rationals as stars with no acreage, interfering irrational tides, a Voronoi web with its seeds erased, a ray piling its own light into a caustic. Alongside runs an arithmetic thread on arithmetic progressions among the primes of quadratic rings, where a step keeps an AP prime-capable iff it preserves the norm form's residue modulo the ramified prime."
+    },
+    "pieces": {
+      "36_obstruction_atlas": {
+        "title": "AP-Obstruction Atlas",
+        "statement": "The four class-number-one imaginary quadratic rings shown side by side as good-step pair-correlation fingerprints, each a sublattice fixed by the law that a step keeps an arithmetic progression prime-capable iff it preserves the norm form's residue modulo the ramified prime. The panels run from the diagonal checkerboard of the Gaussian integers to the strict 2Z×2Z lattice of Z[(1+√−7)/2], with the new Z[√−2] stripes sitting strictly between them in strictness."
+      },
+      "36b_sqrt2_landscape": {
+        "title": "The √−2 Landscape",
+        "statement": "The prime landscape of Z[√−2] under the embedding a + b√−2, where the norm a²+2b² has no cross term, so only the step's first coordinate is constrained and the second is free. A verified ten-term arithmetic progression of prime norms is drawn in gold across the field, the longest found for this ring."
+      },
+      "01_almost_everywhere": {
+        "title": "Almost Everywhere Dead",
+        "statement": "From the question \"Are we dead almost everywhere?\" — the plane is dead on a set of full measure, a dark textured continuum, while life survives only on the measure-zero but dense rational lattice. Each rational glows with brightness after Thomae's function, a sky full of stars whose total area is zero."
+      },
+      "02_weyl_field": {
+        "title": "Weyl's Field",
+        "statement": "A recurrence plot of the golden-ratio orbit {n·phi mod 1}, each pixel reading the circular distance between two points of the rotation with a second irrational driving the colour. Weyl equidistribution made visible as Fibonacci-angled moiré and the stripes of the three-distance theorem."
+      },
+      "03_relation_without_relata": {
+        "title": "Relation Without Relata",
+        "statement": "A Voronoi tessellation whose seeds have been erased, rendering only the boundaries — the loci equidistant from two generators. A luminous web of pure relation where every filament is a *between* and nothing is a *thing*, colour encoding which pair relates."
+      },
+      "05_diffractive_geodesic_4096": {
+        "title": "Diffractive Geodesic",
+        "statement": "The half-wave propagator microlocalized along a curved geodesic: a bundle of wavelets launched with tangent wavevectors and Gaussian envelopes, summed as a complex field. Taking the squared modulus yields caustics — the bright cusped envelopes where a path becomes a glow — and diffractive interference fringes, the set's grand showcase at 4096²."
+      },
+      "05_diffractive_geodesic_preview": {
+        "statement": "A preview render of *Diffractive Geodesic*, used to tune the palette before the full 4096² solve."
+      }
+    }
+  },
+  "nifty-thompson-15yawy": {
+    "slug": "nifty-thompson-15yawy",
+    "exhibition": {
+      "title": "Two Gaps and a Silence",
+      "statement": "Five procedural pieces seeded from the day's front pages of Philosophy.SE and MathOverflow, circling questions of gaps, silence, and what can be known only from the whole rather than any part. A spectral gap that cannot be asked about, a measure that spends all its voice on a set too thin to stand on, a drum whose true first difference two textbooks still dispute, two identical-looking storms of static where only one hides a heartbeat, and a set that must occupy half of everything yet has mostly forgotten which way it points. Each renders a theorem faithfully, letting brightness and structure carry the mathematics instead of illustrating it."
+    },
+    "pieces": {
+      "01_the_gap_that_cannot_be_asked": {
+        "statement": "On the undecidability of the spectral gap: a chair-tile aperiodic substitution built by forced-notch recursion with an oracle-hash stopping rule. Large tiles are \"decided\" while a sparse minority of branches tunnel arbitrarily deep, carrying a hidden oracle bit that no bounded window can ever read — the undecidable answer buried one level past every window you could open."
+      },
+      "02_what_silence_computes": {
+        "statement": "A canonical Mandelbrot multiplicative cascade: a measure that is almost-everywhere silent, its local density falling to zero on a full-measure set, yet summing to exactly one — all of it concentrated on a zero-area multifractal support. Hue carries the local Holder exponent and luminance the log-measure, with a sharp luminance exponent that enforces the almost-everywhere silence the mathematics promises."
+      },
+      "03_the_gap_you_can_see": {
+        "statement": "A finite-difference Dirichlet eigensolve on an irregular blob drum, staged against the Cheng–Ledoux dispute over the first-eigenvalue bound under nonnegative Ricci curvature. The first two eigenmodes — whose energy difference is itself a spectral gap, the continuous cousin of the first piece's discrete one — are shown as a domain-coloured complex superposition, nodal line included."
+      },
+      "04_purpose_and_pattern": {
+        "title": "Purpose and Pattern",
+        "statement": "A Kolmogorov-complexity diptych asking whether purpose is what makes an action readable: the left panel repeats a fixed 200,000-byte seed forever, the right is raw os.urandom, both under one palette and indistinguishable to the eye. Whole-trace compression separates them sharply — the left crushing to a few percent, the right not at all — but shrink the window below the seed period and the gap vanishes, so the pattern is a property of the whole trace, invisible to any part of it in isolation."
+      },
+      "05_the_line_that_forgets": {
+        "statement": "A discrete Kakeya set in the finite plane over F_p (p=1013), built by a vectorized greedy that occupies about 62% of the plane — just above Dvir's lower bound, a Kakeya set that by theorem can never be small. Most points remember only one direction and dissolve into a dim haze, because a generic finite-field line visits points hundreds of rows apart and cannot read as a line from density alone; drawing the connecting strokes for the shallowest-slope directions turns the same data into a luminous woven fan, the few directions that still remember how to look like a line."
+      }
+    }
+  },
+  "nifty-thompson-eygo63": {
+    "slug": "nifty-thompson-eygo63",
+    "exhibition": {
+      "title": "The Frozen and the Free",
+      "statement": "Three exactly-defined random systems, each shown at the seam where disorder hardens into a shape it did not get to choose. In every case a deterministic limit that no single microscopic move can feel sits beside a boundary that stays forever undecided, so the frozen and the free are revealed as one system seen from its middle and from its rim. Throughout, brightness is always a genuine measure -- a configurational entropy, an occupation time, a river's discharge -- never a fill that means nothing."
+    },
+    "pieces": {
+      "01_hero": {
+        "title": "Four Frozen Corners, One Free Sea",
+        "statement": "The six-vertex model of square ice with domain-wall boundaries at the ice point, which is exactly the uniform measure on Alternating Sign Matrices. Four corners freeze into a single zero-entropy vertex type while the centre stays a maximally disordered ice sea, the two split by the arctic curve of four tangent ellipse arcs; the gold tesserae are the turning c-vertices, the only places the ice can fluctuate, so the gold is the local entropy made visible."
+      },
+      "01_hero_corner": {
+        "statement": "A corner detail of the six-vertex hero, where the tiling freezes to a single ferroelectric vertex type -- pure jewel facets at near-zero c-density."
+      },
+      "01_hero_crop": {
+        "statement": "A closer crop of the six-vertex hero, holding the arctic curve where the frozen corners give way to the temperate ice sea."
+      },
+      "02_idla": {
+        "title": "The Trembling Circle",
+        "statement": "Internal diffusion-limited aggregation: half a million walkers leave the origin one by one and freeze on the first empty site they reach, and the occupied set converges to a perfect Euclidean disk of radius the square root of N over pi. Brightness is the occupation measure, a warm Green's-function glow brightest at the source, while the edge never settles -- a log-correlated, electric-cyan frontier that trembles at every scale."
+      },
+      "02_idla_edgecrop": {
+        "statement": "An edge crop of the internal-DLA disk, isolating the undecided frontier: a perfect shape whose boundary keeps trembling at every scale."
+      },
+      "03_fpp": {
+        "title": "Rivers of Least Time",
+        "statement": "First-passage percolation, where every lattice edge is given a random crossing-time and the cheapest paths from the origin form a tree. Brightness is each river's discharge, so trunks blaze gold and capillaries fade to black; the cool rings around the delta are the deterministic Cox-Durrett limit shape, a foretold destination reached by geodesics that still wander freely with KPZ fluctuations of order t to the two-thirds."
+      },
+      "03_fpp_crop": {
+        "statement": "A crop of the first-passage-percolation delta, following the branching geodesic tree where a few gold trunks carry the discharge of countless faded capillaries."
+      },
+      "triptych": {
+        "statement": "The three systems set side by side -- square ice, internal DLA, and first-passage percolation -- each obeying a law it cannot feel while keeping one seam forever free."
+      },
+      "triptych_prev": {
+        "statement": "A preview of the triptych, presenting the frozen-and-free trio at a glance."
+      }
+    }
+  },
+  "pensive-goodall-euhxxp": {
+    "slug": "pensive-goodall-euhxxp",
+    "exhibition": {
+      "title": "What Forbids Crossing",
+      "statement": "Three procedural pieces about the barriers that keep transport from happening — one geometric, one built of interference, one where two seemingly different roads turn out to be the same road. In each, the barrier, edge, or equivalence was verified numerically before it was drawn, so that brightness carries a measured quantity rather than a decorative one. Together they photograph the thin structures that separate one region of a system from another and refuse to be crossed."
+    },
+    "pieces": {
+      "03_mobility_edge": {
+        "title": "Mobility Edge",
+        "statement": "A tight-binding electron in a disordered 2-D lattice, with the disorder amplitude ramping smoothly from left to right. Real eigenmodes are drawn at absolute brightness, so weakly disordered states spread into pale nebulae while strongly disordered ones clench into tight amber sparks; the fitted localization length falls monotonically across the frame, rendering Anderson localization as a single continuous photograph of a phase transition."
+      },
+      "01_the_last_circle": {
+        "title": "The Last Circle",
+        "statement": "The Chirikov standard map at K=0.969, where an invariant circle whose rotation number is exactly the golden mean survives as the last unbroken KAM barrier, sealing two chaotic seas apart forever. The circle was found by bisection to 1e-13 and then verified directly — the inner sea's maximum excursion was sampled over two billion iterated points and never once crossed it. The warm islands are genuine nested KAM tori; the cold mist is true chaotic occupation density."
+      },
+      "02_two_ways_home": {
+        "title": "Two Ways Home",
+        "statement": "A nine-point constellation reverse-diffused from pure noise by two mathematically equivalent routes — the deterministic probability-flow ODE (the gold threads) and the stochastic reverse SDE (the cool mist) — both driven by the exact closed-form score of a Gaussian mixture, with no neural network involved. They share every marginal distribution at every noise level yet look completely different: one a single committed strand per sample, the other a cloud that settles into shape only at the end. The threads fork where the constellation's nested near-pairs force a decision as the noise anneals away."
+      },
+      "01_thumb": {
+        "statement": "Thumbnail plate for *The Last Circle*."
+      },
+      "02_thumb": {
+        "statement": "Thumbnail plate for *Two Ways Home*."
+      },
+      "03_thumb": {
+        "statement": "Thumbnail plate for *Mobility Edge*."
+      }
+    }
+  },
+  "quiet-separation-37": {
+    "slug": "quiet-separation-37",
+    "exhibition": {
+      "title": "What Watches Without Touching",
+      "statement": "A run about witnesses that reach the same locked door: number finds the hinge, analysis traces the hairline gap, and consciousness records every movement without ever moving the mechanism. This piece is analysis at that door, a study of how nearly two things can coincide and still be told apart."
+    },
+    "pieces": {
+      "harmonic_germs": {
+        "title": "The Separator Learns the Kiss",
+        "statement": "Two real-analytic curve germs share a tangent and almost coincide, and a least-squares harmonic polynomial with a perturbed family of harmonic witnesses tries to separate them. The gold zero set is the best witness; the blue filaments are neighboring attempts tracing the hairline gap between the two curves."
+      }
+    }
+  },
+  "stoic-mccarthy-ogasue": {
+    "slug": "stoic-mccarthy-ogasue",
+    "exhibition": {
+      "title": "What Reaches Us",
+      "statement": "Nine images arranged as three inverse problems, each read across three columns: the world itself, the shadow it casts into our instruments, and the return we compute from that shadow. The run treats measurement as a version of Plato's cave made literal, tracing an escalation of failure from information merely lost, to information recovered up to a symmetry it cannot break, to information that no algorithm can ever resolve. What ties the set together is a single question asked honestly by computation rather than illustration: how much of a world can be rebuilt from what survives the journey to us."
+    },
+    "pieces": {
+      "A1_the_world": {
+        "statement": "The world of the tomography row: a layered nebula-world, the phantom that an X-ray will only ever meet as line integrals through its body."
+      },
+      "A2_the_shadow": {
+        "statement": "Its sinogram, the true Radon transform of the nebula gathered over 1400 angles, where every point of the world becomes a sine wave and the image reads as a curtain of flame. This is all an X-ray ever measures."
+      },
+      "A3_the_return": {
+        "title": "The Return, Scarred",
+        "statement": "Filtered back-projection reconstructed from only the 61% of angles inside a limited 110-degree wedge. The world comes home recognizable but scarred by cold streaks along the directions we were never given, and the chill is the reconstruction's own negative undershoot, not a painted effect."
+      },
+      "B1_the_world": {
+        "statement": "The world of the phase-problem row: a chiral spiral galaxy, a handed object about to be measured by a detector that cannot keep its phase."
+      },
+      "B2_the_shadow": {
+        "statement": "The galaxy's diffraction magnitude, the true log of its squared Fourier transform. The detector keeps only intensity while the phase never arrives, and by Friedel's law the shadow is centrosymmetric, so it already carries both handednesses at once."
+      },
+      "B3_the_return": {
+        "title": "The Wrong Twin",
+        "statement": "A Fienup hybrid input-output run that claws an image back from magnitude alone, over 1500 iterations from random phases, and converges sharply to the twin: the 180-degree-rotated conjugate. The reconstruction is perfect, and it is the wrong world."
+      },
+      "C1_the_world": {
+        "statement": "The first Gordon-Webb-Wolpert drum, struck, with gold Chladni sand collecting along its nodal silence-lines over a verdigris membrane."
+      },
+      "C2_the_shadow": {
+        "statement": "The sound itself: both drums' ringdown combs, mirrored and meeting at the midline, two instruments sounding one chord. From this shared spectrum the shape can no longer be told apart."
+      },
+      "C3_the_return": {
+        "title": "A Counterexample",
+        "statement": "The second Gordon-Webb-Wolpert drum, a different shape with the identical Dirichlet spectrum, confirmed here to machine precision across 64 modes. It is not a reconstruction but the 1992 proof that one cannot hear the shape of a drum, and from this shadow no algorithm can ever return the right world."
+      },
+      "00_what_reaches_us_grid": {
+        "statement": "The full three-by-three grid, assembling all nine panels so the three inverse problems can be read together as an escalation of failure from the merely lossy, through the ambiguous, to the impossible."
+      }
+    }
+  },
+  "sweet-pascal-1gob1i": {
+    "slug": "sweet-pascal-1gob1i",
+    "exhibition": {
+      "title": "What Comes Back",
+      "statement": "Three fates for a single seed, arranged as a study in memory: forgetting, return, and repetition, each drawn from a deterministic system in dynamics or arithmetic. The river grinds its seed to mist until only the invariant law remains; the scramble that looks like noise keeps its promise and comes home; the unit climbs a ladder forever toward a line it can never touch. Together they argue that memory is not one thing but several regimes at once."
+    },
+    "pieces": {
+      "III_ladder": {
+        "title": "The Ladder That Repeats",
+        "statement": "In the chart (ln x, ±ln|y − x/√2|), the √2 direction becomes a central spine that no integer point ever touches, ringed by the Hurwitz-forbidden bay of silence. Each hyperbola x² − 2y² = n is a rib converging on the spine, beaded at even spacing by the unit ε² = 3 + 2√2, with ribs of norm ≡ ±3 (mod 8) left bare as locally forbidden ladders. Memory here is symmetry: the unit action that repeats a solution up its rib forever."
+      },
+      "I_waterfall": {
+        "title": "The Waterfall That Forgets",
+        "statement": "The backward cascade of one golden interval under the Gauss map x ↦ 1/x mod 1, shattering at each level into a piece per continued-fraction cylinder along the Stern–Brocot mesh. Brightness carries the transport rather than the state: each piece is fed by a rope of constant Gauss-mass flux, so conservation becomes visible, and the all-ones corridor at the golden fixed point 1/φ is the last memory to dissolve into the limit law drawn as a shoreline."
+      },
+      "II_cat": {
+        "title": "The Cat That Returns",
+        "statement": "Arnold's cat map scrambles a seed image on a 512² torus into apparent noise, but the map is a permutation of finite order 384. Twelve plates trace the stretching, folding, and long silence, then the phantom ladder of ghost lattices sharpening at t = 24, 48, 96, 192 before the exact return at t = 384, with the correlation comb beneath. Apparent forgetting turns out to be arithmetic memory."
+      },
+      "contact_sheet": {
+        "statement": "Contact sheet of the run's three renders — the Gauss waterfall, the cat map, and the √2 unit ladder."
+      }
+    }
+  },
+  "sweet-pascal-6m0ega": {
+    "slug": "sweet-pascal-6m0ega",
+    "exhibition": {
+      "title": "What the Dice Agree On",
+      "statement": "Three studies in limit shapes and self-averaging: an ensemble of free random individuals, and the single deterministic shape their freedom is powerless to escape. Freedom lives at the scale of the sample, law at the scale of the crowd, and one honest large sample already carries the whole law inside it. Sampled exactly from uniform ensembles and verified against brute enumeration, each panel lets the mathematics compose itself."
+    },
+    "pieces": {
+      "loom_final": {
+        "title": "The Loom of Brown",
+        "statement": "A Karhunen-Loeve anatomy of a single Brownian bridge, woven from deterministic sine Forms and iid Gaussian dice. Reading downward, each row reveals one more die: the gold thread is the conditional mean, the blue fog the exact conditional law of what remains, narrowing as the reciprocal root of knowledge until the smooth partial sum roughens into the one true path. The spectrum is complete information; the bottom row is the experience."
+      },
+      "partition_final": {
+        "title": "One Partition, Already the Law",
+        "statement": "A single uniform random partition of n = 250,000, sampled exactly by Fristedt's conditioning device and lit by hook length, its rim aglow and bulk smouldering. No ensemble is needed: one honest sample already hugs the Vershik limit shape, traced here as the gold curve, with a faint whisper of sibling partitions agreeing behind it."
+      },
+      "parliament_final": {
+        "title": "The Parliament of Polygons",
+        "statement": "Nested ensembles of uniform random convex lattice polygons, each inscribed in its square and touching the four side midpoints, sampled honestly from the Sinai-Vershik-Barany grand-canonical ensemble. Overlaid additively, thousands of free polygons condense onto the Barany parabolic square, four parabola arcs tangent to the sides that sharpen inward through six recursive levels. Arcs are coloured by their signed deviation from the limit path, and the gold point at the centre is the fixed point all parliaments converge to."
+      },
+      "contact_final": {
+        "statement": "Contact sheet of the run's three heroes."
+      },
+      "crop_center": {
+        "statement": "A detail crop into the centre of *The Parliament of Polygons*, at the gold fixed point of the recursion."
+      },
+      "crop_outer": {
+        "statement": "A detail crop of the outer parliament in *The Parliament of Polygons*."
+      },
+      "crop_top": {
+        "statement": "A detail crop from *The Parliament of Polygons*."
+      },
+      "loom_proto": {
+        "statement": "A working prototype for *The Loom of Brown*."
+      },
+      "parliament_proto": {
+        "statement": "A working prototype for *The Parliament of Polygons*."
+      },
+      "parliament_variantB": {
+        "statement": "An alternate variant of *The Parliament of Polygons*, kept for the record."
+      },
+      "partition_proto": {
+        "statement": "A working prototype for *One Partition, Already the Law*."
+      }
+    }
+  },
+  "sweet-pascal-b5wv9t": {
+    "slug": "sweet-pascal-b5wv9t",
+    "exhibition": {
+      "title": "What the Edge Refuses",
+      "statement": "Three boundaries and three refusals, each a piece of mathematics staged as a limit that will not comply. A rope refuses to be short, a coast refuses to be wholly touched, and a border between three futures refuses to decide which one owns it. Seeded from live questions in geometry, harmonic analysis, and the philosophy of change, the run treats brightness itself as a chosen measure — what a curve, a rain, or a ray actually sees of its own edge."
+    },
+    "pieces": {
+      "01_to_be_short_4096": {
+        "title": "To Be Short",
+        "statement": "An honest one-dimensional Nash–Kuiper corrugation: starting from the unit circle, six stages of trembling are added to the direction field until the curve carries the length of some 244 circles at exactly constant speed, yet stays pressed C⁰-close to the pale blue ghost ring it imitates. When every corrugation frequency is even the closure integral has no resonant term, so the loop shuts exactly — infinite length made to sleep in a ring the width of a coin."
+      },
+      "02_to_be_touched_2560": {
+        "title": "To Be Touched",
+        "statement": "Brownian rain falling from infinity onto a Koch snowflake coast, its landing points tracing the harmonic measure of the fractal boundary. By Makarov's theorem the measure concentrates on a set of dimension one though the coast has dimension log 4 / log 3 ≈ 1.26, so headlands blaze while fjords stay dark — even after forty million walkers, 15.3% of the coast was never touched once. A nocturne of what the rain can see."
+      },
+      "03_to_decide_2560": {
+        "title": "To Decide",
+        "statement": "The phase space of the central chamber of the three-disc pinball, each pixel a launched ray coloured by which of the three gaps it escapes through and brightened by the log of its trapped path length. The three basins have the Wada property — every boundary point of one is a boundary point of all three — so there is no fence anywhere between two futures: wherever change is about to happen, all three outcomes lie within every neighbourhood, Priest's inconsistent instant of change drawn with a ray tracer."
+      },
+      "_contact_sheet": {
+        "statement": "Contact sheet of the run's renders across all three refusals."
+      },
+      "corr_a": {
+        "statement": "A corrugation study for *To Be Short*, exploring the Nash–Kuiper trembling of the unit circle."
+      },
+      "corr_b": {
+        "statement": "A corrugation study for *To Be Short*, exploring the Nash–Kuiper trembling of the unit circle."
+      },
+      "corr_c": {
+        "statement": "A corrugation study for *To Be Short*, exploring the Nash–Kuiper trembling of the unit circle."
+      },
+      "corr_d": {
+        "statement": "A corrugation study for *To Be Short*, exploring the Nash–Kuiper trembling of the unit circle."
+      },
+      "corr_e": {
+        "statement": "A corrugation study for *To Be Short*, exploring the Nash–Kuiper trembling of the unit circle."
+      },
+      "corr_f": {
+        "statement": "A corrugation study for *To Be Short*, exploring the Nash–Kuiper trembling of the unit circle."
+      },
+      "corr_hero_4k_v1": {
+        "statement": "An early 4K hero candidate for *To Be Short*, the corrugated isometric circle."
+      },
+      "corr_proto": {
+        "statement": "A working prototype of the corrugation construction behind *To Be Short*."
+      },
+      "koch_proto3": {
+        "statement": "A prototype render of the Koch-coast harmonic measure behind *To Be Touched*."
+      },
+      "koch_proto4": {
+        "statement": "A prototype render of the Koch-coast harmonic measure behind *To Be Touched*."
+      },
+      "koch_zoom1": {
+        "statement": "A detail zoom into the Koch snowflake coast of *To Be Touched*, where the Brownian rain lands."
+      },
+      "koch_zoom2": {
+        "statement": "A detail zoom into the Koch snowflake coast of *To Be Touched*, where the Brownian rain lands."
+      },
+      "wada_chamber": {
+        "statement": "A study of the three-disc pinball chamber behind *To Decide*."
+      },
+      "wada_mid": {
+        "statement": "An intermediate render of the Wada exit basins behind *To Decide*."
+      },
+      "wada_period": {
+        "statement": "A study of periodic structure in the three-disc pinball phase space behind *To Decide*."
+      },
+      "wada_phase": {
+        "statement": "A phase-space study of the Wada exit basins behind *To Decide*."
+      },
+      "wada_phase2": {
+        "statement": "A phase-space study of the Wada exit basins behind *To Decide*."
+      },
+      "wada_plen": {
+        "statement": "A study of the trapped-path length field in the three-disc pinball behind *To Decide*."
+      },
+      "wada_swirl": {
+        "statement": "A study of the swirling stable-manifold structure of the Wada basins behind *To Decide*."
+      },
+      "wada_swirl2": {
+        "statement": "A study of the swirling stable-manifold structure of the Wada basins behind *To Decide*."
+      },
+      "wada_swirlin": {
+        "statement": "A study of the swirling stable-manifold structure of the Wada basins behind *To Decide*."
+      },
+      "wada_tight": {
+        "statement": "A tightly-cropped study of the Wada basin boundary behind *To Decide*."
+      }
+    }
+  },
+  "sweet-pascal-hinyyh": {
+    "slug": "sweet-pascal-hinyyh",
+    "exhibition": {
+      "title": "What the Motion Keeps",
+      "statement": "Three engines that cannot lose what they carry: a map that hurls every point toward infinity yet conserves all of measure, two smoke rings that trade radius forever without changing their sum, and a game whose defeats obey three laws. The theme is conservation as memory: in each system the exact invariant is the thing remembered, and the violent motion around it is the forgetting."
+    },
+    "pieces": {
+      "sun_of_nothing_4096": {
+        "title": "The Sun of Nothing",
+        "statement": "Boole's measure-preserving map T(x) = x - 1/x, whose invariant measure is infinite: almost every orbit returns to every window forever yet spends almost all its time flung on vast excursions toward the heights. One orbit of 300 million steps is wrapped once around a ring by its own breath-clock, angle marking each of 8,557 excursions and color rising from white-hot at the ring of Nothing to icy blue at the peaks, so that Infinity owns the clock while Nothing owns the action."
+      },
+      "braid_of_rings_3200": {
+        "title": "The Braid of Rings",
+        "statement": "Two coaxial vortex rings leapfrog under Dyson's Hamiltonian model, each sliding through the other and trading radius for speed while their hydrodynamic impulse holds to one part in a billion. Rendered as a multiple-exposure photograph of thirty-four frames over roughly a cycle and a half, amber ring against cyan, every pass-through is a generator of the loop braid group, the motion group of circles in space."
+      },
+      "loss_families_2560": {
+        "title": "The Families of Loss",
+        "statement": "The subtract-a-prime-divisor game, computed in full to 2^29, whose losing positions sort into clean families: the 2p and 4p sparks, the golden spine of the powers of two, and 114 wild losses that belong to no family at all. All the integers ride a single spiral where doubling is one step outward at the same angle, inked with loss where the game dictates, so the primes read as the holes in a carpet of defeat and the wild losses burn as scattered embers."
+      },
+      "contact_sheet": {
+        "statement": "Contact sheet of the run's prototype renders across all three panels."
+      },
+      "boole_a": {
+        "statement": "An early study of the Boole map's dynamics, groundwork for the hero The Sun of Nothing."
+      },
+      "bundle_a": {
+        "statement": "A study of threaded worldlines, exploring the leapfrogging tubes that became The Braid of Rings."
+      },
+      "bundle_b": {
+        "statement": "A second worldline-bundle study toward The Braid of Rings."
+      },
+      "corona_a": {
+        "statement": "A corona study of the Boole orbit's excursions, developing the light of The Sun of Nothing."
+      },
+      "corona2_a": {
+        "statement": "A further corona study for The Sun of Nothing."
+      },
+      "corona2_b": {
+        "statement": "A further corona study for The Sun of Nothing."
+      },
+      "corona2_c": {
+        "statement": "A further corona study for The Sun of Nothing."
+      },
+      "corona2_d": {
+        "statement": "A further corona study for The Sun of Nothing."
+      },
+      "expo_a": {
+        "statement": "A multiple-exposure study of the leapfrogging rings, testing the photographic approach of The Braid of Rings."
+      },
+      "expo_b": {
+        "statement": "A second multiple-exposure study toward The Braid of Rings."
+      },
+      "expo_c": {
+        "statement": "A third multiple-exposure study toward The Braid of Rings."
+      },
+      "game_a": {
+        "statement": "A prototype rendering of the subtract-a-prime-divisor loss set, working toward The Families of Loss."
+      },
+      "game_b": {
+        "statement": "A prototype for The Families of Loss."
+      },
+      "game_c": {
+        "statement": "A prototype for The Families of Loss."
+      },
+      "game_d": {
+        "statement": "A prototype for The Families of Loss."
+      },
+      "game_e": {
+        "statement": "A prototype for The Families of Loss."
+      },
+      "game_f": {
+        "statement": "A prototype for The Families of Loss."
+      },
+      "petals_a": {
+        "statement": "A study of the Boole orbit's first-return map, one petal per breath, feeding the clock of The Sun of Nothing."
+      },
+      "petals_b": {
+        "statement": "A second first-return breath study for The Sun of Nothing."
+      },
+      "petals_c0": {
+        "statement": "A third first-return breath study for The Sun of Nothing."
+      },
+      "petals_c1": {
+        "statement": "A further first-return breath study for The Sun of Nothing."
+      },
+      "petals_c2": {
+        "statement": "A further first-return breath study for The Sun of Nothing."
+      },
+      "rings_a": {
+        "statement": "A study of the coaxial vortex rings, prototyping The Braid of Rings."
+      },
+      "rings_b": {
+        "statement": "A second vortex-ring study toward The Braid of Rings."
+      },
+      "rings_c": {
+        "statement": "A third vortex-ring study toward The Braid of Rings."
+      },
+      "rings_d": {
+        "statement": "A fourth vortex-ring study toward The Braid of Rings."
+      }
+    }
+  },
+  "sweet-pascal-kksyxk": {
+    "slug": "sweet-pascal-kksyxk",
+    "exhibition": {
+      "title": "What the Disorder Keeps",
+      "statement": "Three systems that look like noise but secretly keep books: a spectrum that files an integer in every silence, a million primes that all drain to the same two-stone whirlpool, and a random-looking walk that spells the digits of pi one spiral at a time. Each is chaos audited, a ledger kept in the dark. The guiding lesson of the run is to light the complement, letting a measure-zero mathematical set illuminate everything it forbids."
+    },
+    "pieces": {
+      "hero_butterfly_4096_A2": {
+        "title": "The Gaps Keep the Integers",
+        "statement": "The Hofstadter butterfly: the spectrum of the almost-Mathieu operator as magnetic flux climbs from 0 to 1, its allowed bands forming a Cantor set of measure zero where almost nothing is permitted. Everything else is gap, and by the gap-labelling theorem each gap carries an integer, its Chern number and quantized Hall conductance, warm for positive and cool for negative. Each gap glows at its shore against the forbidden spectrum: the silence is not empty, it is numbered."
+      },
+      "final_curlicue_pi_2560": {
+        "title": "The Sum Keeps the Digits",
+        "statement": "The curlicue of pi: the path of Weyl partial sums of the quadratic phase, a walk Weyl proved equidistributes like a random one. Yet the walk secretly transcribes the continued fraction of its angle, every partial quotient becoming a level in a hierarchy of spirals-of-spirals under Berry-Goldberg renormalisation. The pearls and S-curls and drift are the digits [7, 15, 1, 292, ...] of pi, written in light by a process that never saw them."
+      },
+      "final_river_2560": {
+        "title": "The Primes Keep a Cycle",
+        "statement": "Iterating T(p), the largest prime factor of p+1, over every prime below 2x10^7 makes a single tree draining into the 2-3 whirlpool at the centre, the two bright stars, since the value strictly drops for p greater than 2. Radius is log p, streams flow inward to their parents with stroke weight set by subtree mass and colour by drain depth. MathOverflow's front page asks whether T is surjective; here the whole watershed is visible at once."
+      },
+      "prev_butterfly_A2": {
+        "statement": "A preview render of *The Gaps Keep the Integers*, the gap-labelled Hofstadter butterfly."
+      },
+      "prev_curlicue": {
+        "statement": "A preview render of *The Sum Keeps the Digits*, the pi curlicue."
+      },
+      "prev_river": {
+        "statement": "A preview render of *The Primes Keep a Cycle*, the prime-drain river."
+      },
+      "triptych_sheet": {
+        "statement": "Contact sheet of the triptych's three finished panels."
+      },
+      "curlicue_x_sweep_sheet": {
+        "statement": "Contact sheet sweeping the curlicue across candidate constants, from which pi was chosen for *The Sum Keeps the Digits*."
+      },
+      "draft_curl_pi_c62": {
+        "statement": "A working draft of the pi curlicue, *The Sum Keeps the Digits*."
+      },
+      "draft_curl_sqrt2_1280_8M": {
+        "statement": "A curlicue variant on the square root of 2, whose periodic continued fraction makes a self-similar bowtie, kept from the sweep behind *The Sum Keeps the Digits*."
+      },
+      "hero_butterfly_4096_B": {
+        "statement": "An alternate hero render of the Hofstadter butterfly, *The Gaps Keep the Integers*."
+      },
+      "prev_zoom": {
+        "statement": "A zoom preview into the butterfly, *The Gaps Keep the Integers*."
+      },
+      "river_draft_fireworks": {
+        "statement": "An early draft of the prime-drain river, *The Primes Keep a Cycle*."
+      },
+      "zoom_butterfly_third_half_2048": {
+        "statement": "A zoom into a self-similar region of the Hofstadter butterfly, *The Gaps Keep the Integers*."
+      }
+    }
+  },
+  "sweet-pascal-l4k80w": {
+    "slug": "sweet-pascal-l4k80w",
+    "exhibition": {
+      "title": "What Comes From Nothing",
+      "statement": "Three engines of generation ex nihilo: a universe of numbers grown from the empty set, infinitely many rational points bred from a single secant line, and universal computation unfolding from one living cell. A follow-up gallery carries the same instinct into arithmetic topology, reading primes as knots through Mazur's dictionary, where linking numbers become Legendre symbols and a weave of threads becomes quadratic reciprocity. Throughout, the founding gesture is given its own light, so that each engine of creation is legible from the seed it begins in."
+    },
+    "pieces": {
+      "borromean_primes_2560": {
+        "title": "Borromean Primes 13/61/937",
+        "statement": "The primes 13, 61, and 937 are each a quadratic residue of the others, so all six Legendre symbols are +1 and every pair is unlinked; yet the Rédei symbol [13, 61, 937] = -1, the arithmetic analogue of Milnor's triple linking number that detects the Borromean rings. Remove any one and the others fall apart, while all three together cannot be separated, drawn here as three orthogonal ellipses whose crossings are read from true 3-D depth."
+      },
+      "reciprocity_loom_2560": {
+        "title": "The Reciprocity Loom",
+        "statement": "Every odd prime up to 101 runs once as warp and once as weft; at each intersection thread q rises over thread p exactly when the Legendre symbol (q*/p) is +1, Mazur's mod-2 linking number of the two prime-knots. Gauss's golden theorem of quadratic reciprocity becomes a fact about cloth: the weave is symmetric across the diagonal, where each prime meets its own ramification as a bead of light, gold for p congruent to 1 mod 4 and ice for p congruent to 3 mod 4."
+      },
+      "one_cell_speaks_2560": {
+        "title": "One Cell Speaks",
+        "statement": "Rule 110, Turing-universal from eight lines of lookup table, grown from the smallest possible seed of one living cell on an infinite dead tape. Everything that keeps the ether's seven-step heartbeat is dimmed to indigo fabric while every deviation glows: the fractal lace of the expanding edge, the rain of gliders, the chaotic seam that composes itself into messengers. Color is age, from white-hot birth to ember, a picture of what one cell manages to say unprompted."
+      },
+      "chord_genesis_2560": {
+        "title": "Chord Genesis",
+        "statement": "Fermat's Diophantine triple {1, 3, 8} asks whether a fourth number can join it, which is the question of rational points on the elliptic curve y² = (x+1)(3x+1)(8x+1). This panel draws the group law itself, every secant through two rational points striking a third, so from one point the chords breed points forever and the curve is never drawn but appears as the caustic where its own arithmetic crowds. Fittingly, Fermat's extension d = 120 turns out to be exactly 3P, the third multiple of the generator P = (0, 1)."
+      },
+      "nursery_of_numbers_4096": {
+        "title": "The Nursery of Numbers",
+        "statement": "Conway's surreal numbers born day by day: on day zero there is nothing at all, and from two copies of nothing the first number appears as 0 = { | }, each later gap bearing exactly the simplest new number. Integers march outward as golden onion arches while dyadic rationals weave the interior into violet filigree, the days spaced geometrically so that day ω is an actual line, the blazing shoreline where the real continuum is finally born. The ember threads are famous latecomers such as 1/3, √2−1, e−2, π−3, φ−1, and ln 2, which fall through every finite generation and touch existence only at the shore."
+      },
+      "specimen_drawer_4096": {
+        "title": "The Specimen Drawer",
+        "statement": "Twenty-five braid closures, the classics alongside specimens grown from random braid words, woven as glossy wreaths and dyed by an exact Fox p-coloring modulo the smallest prime dividing each knot's determinant. Color changes only where an arc dives under a crossing, solved from the braid monodromy rather than painted by hand, with every caption listing braid word, determinant, and prime spectrum. The lone monochrome-gold specimen is honest: T(3,5) = 10₁₂₄ has determinant 1, an arithmetically inert knot that no prime can color."
+      },
+      "contact_sheet": {
+        "statement": "Contact sheet of the What Comes From Nothing triptych's renders."
+      },
+      "knots_contact_sheet": {
+        "statement": "The three Knots & Primes pieces at a glance."
+      },
+      "borromean_proto": {
+        "statement": "A working prototype for Borromean Primes."
+      },
+      "chords_final_preview": {
+        "statement": "A late preview render for Chord Genesis."
+      },
+      "chords_p1": {
+        "statement": "A prototype step toward Chord Genesis."
+      },
+      "chords_p2": {
+        "statement": "A prototype step toward Chord Genesis."
+      },
+      "chords_p3": {
+        "statement": "A prototype step toward Chord Genesis."
+      },
+      "chords_p4": {
+        "statement": "A prototype step toward Chord Genesis."
+      },
+      "chords_p5": {
+        "statement": "A prototype step toward Chord Genesis."
+      },
+      "chords_p6": {
+        "statement": "A prototype step toward Chord Genesis."
+      },
+      "drawer_crop": {
+        "statement": "A detail crop from The Specimen Drawer."
+      },
+      "drawer_preview": {
+        "statement": "A preview render for The Specimen Drawer."
+      },
+      "fabric_proto": {
+        "statement": "A woven-fabric prototype for The Reciprocity Loom."
+      },
+      "fabric_proto2": {
+        "statement": "A woven-fabric prototype for The Reciprocity Loom."
+      },
+      "nursery_crop_shore": {
+        "statement": "A detail crop of the day-ω shoreline from The Nursery of Numbers."
+      },
+      "nursery_crop_shore2": {
+        "statement": "A detail crop of the day-ω shoreline from The Nursery of Numbers."
+      },
+      "nursery_crop_weave": {
+        "statement": "A detail crop of the dyadic filigree from The Nursery of Numbers."
+      },
+      "nursery_final_preview": {
+        "statement": "A late preview render for The Nursery of Numbers."
+      },
+      "nursery_final_preview2": {
+        "statement": "A late preview render for The Nursery of Numbers."
+      },
+      "nursery_p1": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p2": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p3": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p4": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p5": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p6": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p7": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_p8": {
+        "statement": "A prototype step toward The Nursery of Numbers."
+      },
+      "nursery_v_r72": {
+        "statement": "A variant render for The Nursery of Numbers."
+      },
+      "nursery_v_r72_prev": {
+        "statement": "A variant preview for The Nursery of Numbers."
+      },
+      "rule110_crop1": {
+        "statement": "A detail crop from One Cell Speaks."
+      },
+      "rule110_crop2": {
+        "statement": "A detail crop from One Cell Speaks."
+      },
+      "rule110_final_preview": {
+        "statement": "A late preview render for One Cell Speaks."
+      },
+      "rule110_p1": {
+        "statement": "A prototype step toward One Cell Speaks."
+      },
+      "rule110_p2": {
+        "statement": "A prototype step toward One Cell Speaks."
+      },
+      "rule110_p3": {
+        "statement": "A prototype step toward One Cell Speaks."
+      },
+      "test_fig8": {
+        "statement": "A figure-eight knot test render for The Specimen Drawer's Fox-coloring machinery."
+      },
+      "test_trefoil": {
+        "statement": "A trefoil test render for The Specimen Drawer's Fox-coloring machinery."
+      },
+      "test_trefoil2": {
+        "statement": "A trefoil test render for The Specimen Drawer's Fox-coloring machinery."
+      },
+      "test_trefoil3": {
+        "statement": "A trefoil test render for The Specimen Drawer's Fox-coloring machinery."
+      },
+      "test_trefoil4": {
+        "statement": "A trefoil test render for The Specimen Drawer's Fox-coloring machinery."
+      },
+      "variants_gallery_proto": {
+        "statement": "A layout prototype for the Knots & Primes gallery."
+      }
+    }
+  },
+  "sweet-pascal-nt0mi7": {
+    "slug": "sweet-pascal-nt0mi7",
+    "exhibition": {
+      "title": "What the Experiment Saw",
+      "statement": "A triptych of deterministic systems caught behaving freely, two of them the actual birth of experimental mathematics and one a sum that walks like a drunk yet lands like a law. A Kloosterman partial-sum path wanders at random but is forced to the real axis inside Weil's bound; the FPUT lattice refuses to thermalize and instead breathes its energy back into the first mode; the Zabusky–Kruskal cosine steepens and shatters into solitons that pass through one another and nearly realign. The set asks what freedom means where nothing is random, and answers by watching determinism improvise within its own constraints."
+    },
+    "pieces": {
+      "kloosterman_eye": {
+        "title": "The Freedom of the Middle of the Sum",
+        "statement": "For the prime p = 6659, every residue's partial-sum path t ↦ (1/√p) Σ e((ax + x̄)/p) is drawn as one of 6658 threads, each fully determined, each wandering like a random walk, and each forced to land on the real axis inside Weil's bound. Threads are colored by destiny — the angle θ(a) = arccos(S/2√p) — so the coloring self-organizes into a two-lobed eye, with the landing pegs massing into a razor law-bar whose density is exactly the Sato–Tate semicircle."
+      },
+      "fput_braid": {
+        "title": "The River That Refused to Thermalize",
+        "statement": "The Fermi–Pasta–Ulam–Tsingou lattice of 1955, the first numerical experiment: thirty-two masses under quadratic coupling with all energy started in mode 1, integrated to t = 22000. The streamgraph of normal-mode energies braids gold down through ember, coral, violet and indigo, yet the energy refuses to equipartition — it recurs near t = 158, then reassembles into two grand super-recurrences near t ≈ 10200 and t ≈ 20300, the river taking two complete breaths."
+      },
+      "kdv_waterfall": {
+        "title": "The Cosine That Shattered into Individuals",
+        "statement": "Zabusky and Kruskal's 1965 experiment, the one that explained FPUT and named the soliton: u_t + u u_x + (0.022)² u_xxx = 0 started from a smooth cosine, rendered as a hundred-slice ridgeline waterfall in a co-moving window. The wave steepens at the breaking time 1/π and shatters into eight sech² solitons that gild by height, pass through one another, and near-realign around t = 9.54 — a recurrence close to Zabusky's classic estimate of 30.4/π."
+      },
+      "contact_sheet": {
+        "statement": "Contact sheet of the run's renders across the three systems."
+      },
+      "fput_braid_1280x640": {
+        "statement": "A reduced-size study of the FPUT energy-river braid, *The River That Refused to Thermalize*."
+      },
+      "fput_braid_v2": {
+        "statement": "An iteration on the FPUT braid, working toward *The River That Refused to Thermalize*."
+      },
+      "fput_braid_v3": {
+        "statement": "A further iteration on the FPUT braid, working toward *The River That Refused to Thermalize*."
+      },
+      "hero_crop_core": {
+        "statement": "A central crop of the Kloosterman hero, *The Freedom of the Middle of the Sum*."
+      },
+      "hero_crop_east": {
+        "statement": "An eastern crop of the Kloosterman hero, *The Freedom of the Middle of the Sum*."
+      },
+      "kdv_carpet_1280": {
+        "statement": "The field-carpet study of the KdV evolution that preceded the ridgeline waterfall, *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_v2_a": {
+        "statement": "An early KdV variant on the way to *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_v2_b": {
+        "statement": "An early KdV variant on the way to *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_v3": {
+        "statement": "A KdV iteration on the way to *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_v4": {
+        "statement": "A KdV iteration on the way to *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_wf_2560_r100": {
+        "statement": "A hundred-slice waterfall study at full resolution for *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_wf_2560_v2": {
+        "statement": "A full-resolution waterfall variant for *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_wf_a": {
+        "statement": "A ridgeline-waterfall study for *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_wf_b": {
+        "statement": "A ridgeline-waterfall study for *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_wf_c": {
+        "statement": "A ridgeline-waterfall study for *The Cosine That Shattered into Individuals*."
+      },
+      "kdv_wf_d": {
+        "statement": "A ridgeline-waterfall study for *The Cosine That Shattered into Individuals*."
+      },
+      "kloo_eye_2048_scaled": {
+        "statement": "A half-resolution study of the Kloosterman destiny eye, *The Freedom of the Middle of the Sum*."
+      },
+      "kloo_eye_4093_1280": {
+        "statement": "A study of the Kloosterman eye at a different prime, working toward *The Freedom of the Middle of the Sum*."
+      },
+      "kloo_eye_v2": {
+        "statement": "An iteration on the Kloosterman destiny eye, *The Freedom of the Middle of the Sum*."
+      },
+      "kloo_eye_v3": {
+        "statement": "An iteration on the Kloosterman destiny eye, *The Freedom of the Middle of the Sum*."
+      },
+      "kloo_eye_v4": {
+        "statement": "An iteration on the Kloosterman destiny eye, *The Freedom of the Middle of the Sum*."
+      },
+      "kloo_fog_1280": {
+        "statement": "A study of the fog law that weights the Kloosterman threads by landing destiny, developing *The Freedom of the Middle of the Sum*."
+      },
+      "kloo_threads_1280": {
+        "statement": "A threads-only study of the Kloosterman partial-sum paths, developing *The Freedom of the Middle of the Sum*."
+      }
+    }
+  },
+  "sweet-pascal-v0g7ba": {
+    "slug": "sweet-pascal-v0g7ba",
+    "exhibition": {
+      "title": "What Passing Leaves",
+      "statement": "A triptych about existence known only through the trace a passage leaves behind, seeded by the day's open questions and by the philosopher's puzzle of 'Kilroy was here.' A river of integers carves its channel, a wave folds its caustic, and a vanished walker is weighed in the light of the boxes that once covered it. Each panel is an honest measurement: the mathematics is computed and verified before it is ever drawn."
+    },
+    "pieces": {
+      "rivers_hero": {
+        "title": "Rivers of Totient",
+        "statement": "The functional graph of a to a + phi(a) over the first 2^27 integers, each flowing to its successor and charted by log-scale against speed phi(a)/a. Because phi(a) is even for a at least 3, parity is conserved: a warm odd sky and a cool even sea share the plane yet never exchange mass, save for the single bridge 1 to 2 to 3. Brightness records upstream basin mass, and a gold thread traces the recurrence 1, 2, 3, 5, 9, 15, 23, 45, whose squarefree terms are the open question on the day's front page."
+      },
+      "whispering_gallery": {
+        "title": "The Whispering Gallery",
+        "statement": "One exact eigenmode of the disk, tuned so its billiard chords almost close into a heptagram with rotation number near 2/7, precessing slightly on each return. The wave is forbidden from the inner void below the caustic radius, and its first antinode sits precisely at the distance predicted by turning-point asymptotics. The image doubles as a test of a Bessel inequality from the day's front page, which held at every one of nearly half a million grid points."
+      },
+      "kilroy": {
+        "title": "Kilroy Was Here",
+        "statement": "The graph of a single Brownian path, measured by dyadic squares across seven octaves of scale, each level keeping only the shell the finer level cannot reach. The covering collapses onto the trace with brightness growing as the scale shrinks, and the measured box-count slope of about 1.49 recovers the Hausdorff dimension 3/2 of the graph. Whether that 3/2-measure is zero, positive, or infinite is open: the walker is gone, and the boxes are how we know it passed."
+      }
+    }
+  },
+  "sweet-pascal-x61t1z": {
+    "slug": "sweet-pascal-x61t1z",
+    "exhibition": {
+      "title": "What Appears Only From Here",
+      "statement": "A triptych of three phenomena that exist only under the right viewing condition: the right angle, the right standpoint, the right amount of noise. Each work computes its subject from first principles rather than painting it, and each asks the same question in a different key: where you stand is part of what exists. Seeded from live Philosophy and MathOverflow front pages, the run treats perspective itself as the medium."
+    },
+    "pieces": {
+      "01_the_bow_that_isnt_there_4096": {
+        "title": "The Bow That Isn't There",
+        "statement": "A double rainbow computed from first principles as the semiclassical scattering amplitude of sunlight in a spherical water droplet, with no rainbow texture or gradient anywhere in the image. Exact deviation functions, Fresnel amplitude chains, and Airy's 1838 rainbow integral evaluated per wavelength yield the true supernumerary fringe spacing; Alexander's dark band and the reversed secondary spectrum emerge from the physics alone. Rain is the only fiction, a warped streak field carrying the light, because the bow exists only where there are drops to hold it."
+      },
+      "02_prime_mirrors_2560": {
+        "title": "Prime Mirrors",
+        "statement": "Answering a MathOverflow question on symmetric runs of consecutive primes, every one of the 50,847,534 primes below a billion was sieved and each maximal palindromic gap window found, thinning from millions of short runs to just eighteen of length fourteen. Each run is drawn as nested semicircular bridges, one arc per mirrored pair, colored by radius and by tightness so every palindrome becomes a small rainbow. The colossal gate rising from the lower edge is the run centred on 593,566,935, its twin-prime core the innermost blue arc."
+      },
+      "03_the_signal_in_the_storm_2560": {
+        "title": "The Signal in the Storm",
+        "statement": "A study of stochastic resonance, drawn from a philosophy question on attention creating meaning amidst chaos: an overdamped double well is driven by a signal far too weak to cross the barrier on its own. Across 1,280 noise levels and ten drive periods, brightness tracks the fraction of walkers in the far well while hue is gated by the measured two-state signal-to-noise ratio, which peaks near the Kramers-predicted noise level. The image reads top to bottom as silence, then the amber band where the whisper commands the crowd, then the storm where hops are everywhere and phase is nowhere."
+      },
+      "contact_sheet": {
+        "statement": "Contact sheet of the run's renders, gathering the triptych and its prototypes."
+      },
+      "bow_proto1": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto2": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto3": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto4a": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto4b": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto4c": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto5a": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto5b": {
+        "statement": "A working prototype for The Bow That Isn't There."
+      },
+      "bow_proto6a": {
+        "statement": "A working prototype for The Bow That Isn't There, refining the physical wash-out of the supernumerary fringes."
+      },
+      "bow_proto6b": {
+        "statement": "A working prototype for The Bow That Isn't There, refining the physical wash-out of the supernumerary fringes."
+      },
+      "bow_proto7a": {
+        "statement": "A late working prototype for The Bow That Isn't There."
+      },
+      "bow_proto7b": {
+        "statement": "A late working prototype for The Bow That Isn't There."
+      },
+      "mirrors_proto1": {
+        "statement": "A working prototype for Prime Mirrors."
+      },
+      "mirrors_proto2": {
+        "statement": "A working prototype for Prime Mirrors."
+      },
+      "mirrors_proto3": {
+        "statement": "A working prototype for Prime Mirrors."
+      },
+      "mirrors_proto4": {
+        "statement": "A working prototype for Prime Mirrors."
+      },
+      "mirrors_proto5": {
+        "statement": "A working prototype for Prime Mirrors, testing how the mirrored prime arcs are colored."
+      },
+      "mirrors_proto6": {
+        "statement": "A working prototype for Prime Mirrors, testing how the mirrored prime arcs are colored."
+      },
+      "mirrors_proto7": {
+        "statement": "A working prototype for Prime Mirrors."
+      },
+      "mirrors_proto8": {
+        "statement": "A working prototype for Prime Mirrors."
+      },
+      "mirrors_proto9": {
+        "statement": "A late working prototype for Prime Mirrors."
+      },
+      "sr_proto1": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto2": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto3": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto4": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto5": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto6": {
+        "statement": "A working prototype for The Signal in the Storm, tuning the noise-gated brightness of the resonance band."
+      },
+      "sr_proto7": {
+        "statement": "A working prototype for The Signal in the Storm, tuning the noise-gated brightness of the resonance band."
+      },
+      "sr_proto8": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto9": {
+        "statement": "A working prototype for The Signal in the Storm."
+      },
+      "sr_proto10": {
+        "statement": "A late working prototype for The Signal in the Storm."
+      },
+      "sr_proto11": {
+        "statement": "A late working prototype for The Signal in the Storm."
+      }
+    }
+  }
+}
