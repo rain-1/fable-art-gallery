@@ -12,11 +12,11 @@
 
 import * as THREE from 'three';
 
-// Enough that a room's own fittings are all lit at once, few enough that the
-// shader uniform budget is never in danger. Every extra light here is compiled
-// into every material in the scene, so these numbers are not free.
-const POINTS = 12;
-const SPOTS = 6;
+// Enough that one room's lamps and its wall-washes can all be lit at once —
+// a big room has ~9 ceiling lamps, and if the pool is smaller than that the
+// picture lights never get a turn and the walls go black.
+const POINTS = 16;
+const SPOTS = 8;
 
 export class LightPool {
   constructor(scene) {

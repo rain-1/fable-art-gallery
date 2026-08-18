@@ -131,9 +131,13 @@ export class UI {
     this.img.src = w.img.wall;
     this.spin.style.display = 'block';
 
-    const statement = (w.statement || '').trim();
-    const fallback = art.group?.statement?.trim() || '';
-    const body = statement || fallback;
+    // A work's own statement and its exhibition's are both worth reading, and in
+    // the Long Room the exhibition note is often the richer of the two — it is
+    // where Claude Fable describes the whole triptych and what was verified. Show
+    // the piece's words first, then the room's, rather than picking one.
+    const statement = demarkdown((w.statement || '').trim());
+    const exhibition = demarkdown(art.group?.statement?.trim() || '');
+    const showExhibition = exhibition && exhibition !== statement;
 
     const px = `${w.w} × ${w.h}`;
     const kindWord = {
@@ -153,10 +157,20 @@ export class UI {
         ${w.animated ? '<span>animated</span>' : ''}
       </div>
       <div class="body">${
-        body
-          ? esc(body)
-          : '<em>No statement was written for this piece. It was made, and kept.</em>'
+        statement
+          ? esc(statement)
+          : showExhibition
+            ? ''
+            : '<em>No statement was written for this piece. It was made, and kept.</em>'
       }</div>
+      ${
+        showExhibition
+          ? `<div class="exhibition">
+               <h3>${esc(art.group.title)}</h3>
+               <div class="body">${esc(exhibition)}</div>
+             </div>`
+          : ''
+      }
       <div class="links">
         <a href="${w.img.orig}" target="_blank" rel="noopener">View the original file</a>
         ${
@@ -200,7 +214,7 @@ export class UI {
         const room = rooms.find((r) => r.id === group.id);
         if (!room) continue;
         const btn = document.createElement('button');
-        btn.innerHTML = `<span class="n">${esc(group.title)}</span>
+        btn.innerHTML = `<span class="n">${esc(roomName(group))}</span>
           <span class="c">${group.works.length} works${group.date ? ` · ${esc(group.date)}` : ''}</span>`;
         btn.addEventListener('click', () => {
           this.toggleMap(false);
@@ -225,4 +239,31 @@ function esc(s) {
   return String(s).replace(/[&<>"]/g, (c) =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]
   );
+}
+
+/**
+ * A room's name for the directory.
+ *
+ * The e-ink rooms are named from the artist's own run-log headings, which are
+ * diary entries rather than titles ("day 2. Conjunction day. (No run on Jul 8 —
+ * schedule started Jul 7…"). Take the first sentence and let the rest go.
+ */
+function roomName(group) {
+  const t = demarkdown(group.title || '').trim();
+  const first = t.split(/(?<=\.)\s+/)[0] || t;
+  const clean = first.replace(/\s*\([^)]*$/, '').replace(/[.,;:—-]\s*$/, '').trim();
+  return (clean.length > 3 ? clean : t).slice(0, 60);
+}
+
+/**
+ * The Long Room's statements come out of a markdown memory file, so they arrive
+ * carrying **bold** and `code` marks. Strip them — a wall label should not show
+ * its own punctuation.
+ */
+function demarkdown(s) {
+  return String(s)
+    .replace(/\*\*(.+?)\*\*/gs, '$1')
+    .replace(/`([^`]+)`/gs, '$1')
+    .replace(/\*(?!\s)(.+?)(?<!\s)\*/gs, '$1')
+    .replace(/[*`]/g, ''); // any stragglers: unmatched marks left by truncation
 }

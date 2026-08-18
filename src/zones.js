@@ -100,24 +100,23 @@ export function makePalettes() {
     // The Atelier — a chart room. Oiled walnut, brass, lamplight, a green-black
     // ceiling with the unfinished constellation on it.
     atelier: {
-      // Board flooring: long straight boards, not swirling burl. `rings` is what
-      // makes wood read as timber rather than as marbled fluid — keep it low and
-      // let the repeat do the work.
       floor: std(
         wood({
           seed: 31,
-          light: [0.34, 0.23, 0.14],
-          dark: [0.20, 0.13, 0.08],
-          rings: 5,
-          repeat: [3, 16],
-          normalStrength: 0.12,
+          light: [0.26, 0.155, 0.085],
+          dark: [0.12, 0.07, 0.04],
+          rings: 5, // broad boards, not corduroy
+          repeat: [4, 7],
+          normalStrength: 0.18,
           key: 'atl-floor',
         }),
-        { roughness: 0.55, metalness: 0.02, normalScale: new THREE.Vector2(0.25, 0.25) }
+        // oiled boards, not varnished: high roughness, or the environment light
+        // sits on top of the timber as a pale sheen and bleaches it pink
+        { roughness: 0.88, metalness: 0.0, normalScale: new THREE.Vector2(0.35, 0.35) }
       ),
       // a deep sea-green: the colour of a chart room, and of the Cartographer's sea
       wall: std(
-        plaster({ seed: 6, colour: [0.24, 0.29, 0.29], mottle: 0.022, repeat: [3, 2], key: 'atl-wall' }),
+        plaster({ seed: 6, colour: [0.15, 0.19, 0.19], mottle: 0.022, repeat: [3, 2], key: 'atl-wall' }),
         { roughness: 0.95 }
       ),
       panel: std(
@@ -200,12 +199,13 @@ export function makePalettes() {
 // ------------------------------------------------------------- hanging styles
 export const STYLES = {
   line: {
-    height: 1.5,
-    heroHeight: 1.9,
-    studyHeight: 1.0,
-    gap: 1.35,
-    maxWidth: 3.0,
-    maxHeight: 2.4,
+    height: 1.95,
+    heroHeight: 2.4,
+    studyHeight: 1.2,
+    gap: 1.3,
+    maxWidth: 3.4,
+    maxHeight: 2.7,
+    glow: 0.22,
     frameColour: 0x24231f,
     frameWidth: 0.045,
     frameDepth: 0.045,
@@ -220,6 +220,7 @@ export const STYLES = {
     heroHeight: 2.4,
     studyHeight: 1.2,
     gap: 1.25,
+    glow: 0.42,
     centreY: 1.95, // clear of the wainscot
     maxWidth: 4.6,
     maxHeight: 2.9,
@@ -234,6 +235,7 @@ export const STYLES = {
   },
   eink: {
     // the real screens are 400x300 on a desk — hung small, and lit like relics
+    glow: 0.16, // they read well already; this only keeps the paper white
     height: 0.86,
     heroHeight: 0.86,
     studyHeight: 0.86,
@@ -251,12 +253,13 @@ export const STYLES = {
     centreY: 1.55,
   },
   math: {
-    height: 1.75,
-    heroHeight: 2.75,
-    studyHeight: 1.0,
+    height: 2.05,
+    heroHeight: 3.1,
+    studyHeight: 1.15,
     gap: 1.1,
-    maxWidth: 4.4,
-    maxHeight: 3.2,
+    maxWidth: 4.8,
+    maxHeight: 3.5,
+    glow: 0.55,
     frameColour: 0x0e0e10,
     frameWidth: 0.05,
     frameDepth: 0.05,
@@ -570,12 +573,12 @@ export function buildClairDeLigne(b, ctx, zone, pal) {
     axis: 'z',
     sign: -1,
     start: 15,
-    height: 8.5,
+    height: 7.0,
     minW: 17,
     minD: 16,
     maxW: 22,
     lightColour: 0xf2f6ff,
-    lightIntensity: 12,
+    lightIntensity: 26,
     zoneName: zone.name,
     onRoom: (bb, room, palette) => {
       // clerestory: a band of daylight high on both long walls
@@ -621,22 +624,11 @@ export function buildAtelier(b, ctx, zone, pal) {
     minD: 20,
     maxW: 30,
     lightColour: 0xffc98a,
-    lightIntensity: 34,
+    lightIntensity: 24,
     dark: true,
     zoneName: zone.name,
     onRoom: (bb, room, palette) => {
       const { centre: c, w, d, height } = room;
-
-      // Picture lights. The plates are mostly night scenes — dark ink on dark
-      // ground — so without a wash raking down each wall they simply vanish.
-      for (const [sx, sz] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) {
-        wallWash(
-          bb,
-          c.x + sx * (w / 2 - 3.0), height - 1.4, c.z + sz * (d / 2 - 3.0),
-          c.x + sx * (w / 2), 2.0, c.z + sz * (d / 2),
-          0xffd9a8, 60, 1.0, 0.75
-        );
-      }
 
       // wainscot: waist-high timber panelling all round. It must stop below the
       // pictures — panelling that reaches the frames eats the plates.
@@ -713,7 +705,7 @@ export function buildAtelier(b, ctx, zone, pal) {
         glow.scale.set(2.6, 2.6, 2.6);
         bb.add(glow);
 
-        bb.lights.point(lx, height - 1.75, lz, 0xffb765, 30, 24);
+        bb.lights.point(lx, height - 1.75, lz, 0xffb765, 46, 26);
       }
 
       // the chart table at the centre of the room
@@ -758,7 +750,7 @@ export function buildEink(b, ctx, zone, pal) {
     maxW: 18,
     corridor: 6,
     lightColour: 0xffffff,
-    lightIntensity: 14,
+    lightIntensity: 22,
     zoneName: zone.name,
     onRoom: (bb, room, palette) => {
       const { centre: c, w, d, height } = room;
@@ -812,7 +804,7 @@ export function buildLongRoom(b, ctx, zone, pal) {
     maxW: 30,
     corridor: 7,
     lightColour: 0xbfd0e6,
-    lightIntensity: 8,
+    lightIntensity: 13,
     dark: true,
     zoneName: zone.name,
     onRoom: (bb, room, palette, style, c2, meta) => {

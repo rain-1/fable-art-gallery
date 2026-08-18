@@ -194,13 +194,15 @@ export function wood(opts = {}) {
     for (let x = 0; x < size; x++) {
       const u = x / size;
       const v = y / size;
-      // rings run along x; wobble them so the grain is never mechanical
-      const wob = fbm(noise, u * 2, v * 8, 4) * 0.55;
-      const r = (v * rings + wob * 3) % 1;
-      let ring = Math.pow(Math.abs(Math.sin(r * Math.PI)), 1.6);
-      const fibre = fbm(noise, u * 120, v * 6, 3) * 0.12;
-      const fleck = Math.pow(Math.max(0, fbm(noise, u * 60, v * 220, 2)), 3) * 0.25;
-      const m = clamp(ring * 0.8 + fibre + fleck, 0, 1);
+      // Rings run along the plank; they wobble, but only slightly. A big wobble
+      // reads as marbled swirl — psychedelic, not timber. The grain should
+      // wander a little and otherwise run straight.
+      const wob = fbm(noise, u * 1.5, v * 4, 3) * 0.5;
+      const r = (v * rings + wob * 0.7) % 1;
+      let ring = Math.pow(Math.abs(Math.sin(r * Math.PI)), 2.2);
+      const fibre = fbm(noise, u * 180, v * 4, 3) * 0.09;
+      const fleck = Math.pow(Math.max(0, fbm(noise, u * 60, v * 220, 2)), 3) * 0.18;
+      const m = clamp(ring * 0.55 + fibre + fleck, 0, 1);
 
       const i = (y * size + x) * 4;
       img.data[i] = (dark[0] * m + light[0] * (1 - m)) * 255;

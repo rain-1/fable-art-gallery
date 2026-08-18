@@ -68,12 +68,14 @@ async function boot() {
   // RoomEnvironment ships with three — nothing is fetched.
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-  scene.environmentIntensity = 0.22;
+  scene.environmentIntensity = 0.42;
 
-  // Kept deliberately low. The rooms are lit by their own lamps and washes; a
-  // big ambient term flattens everything into the same grey.
-  scene.add(new THREE.AmbientLight(0xb9c4d4, 0.16));
-  scene.add(new THREE.HemisphereLight(0xdfe6f2, 0x24242a, 0.28));
+  // Only a small fixed pool of real lights follows the visitor (see lights.js),
+  // so the ambient term is doing more work here than it would in a scene where
+  // every lamp is real: it is the floor below which no room may go dark. Too low
+  // and the wings go black; too high and everything flattens to one grey.
+  scene.add(new THREE.AmbientLight(0xb9c4d4, 0.4));
+  scene.add(new THREE.HemisphereLight(0xdfe6f2, 0x2b2b33, 0.5));
 
   // ----------------------------------------------------------------- world
   say('cutting the marble…', 15);
@@ -182,6 +184,21 @@ async function boot() {
 
   const inspect = () => {
     if (looking && !ui.open) ui.openInspect(looking);
+  };
+
+  // for tools/verify.mjs: what is actually under the reticle right now?
+  window.__pickDebug = () => {
+    raycaster.setFromCamera(centre, camera);
+    raycaster.far = REACH;
+    return {
+      looking: looking?.work.title ?? null,
+      hits: raycaster.intersectObjects(pickables, false).map((h) => ({
+        title: h.object.userData.art?.work.title ?? '(no art)',
+        distance: +h.distance.toFixed(2),
+      })),
+      pickables: pickables.length,
+      nullPickables: pickables.filter((p) => !p).length,
+    };
   };
 
   renderer.domElement.addEventListener('click', () => {

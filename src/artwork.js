@@ -43,6 +43,24 @@ export class Artwork {
   }
 }
 
+/**
+ * Point a frame at a texture.
+ *
+ * The picture is also its own emissive map. Only a small pool of real lights
+ * follows the visitor (see lights.js), so a picture that relied on lamps alone
+ * would drop into blackness the moment the pool moved on — which is exactly
+ * what happened to the Atelier's plates and the Long Room. A modest self-glow
+ * means a work is always legible, and in the Long Room, where the mathematics
+ * genuinely is luminous, it is what the pieces want anyway.
+ */
+function setTexture(art, tex) {
+  const m = art.mesh?.material;
+  if (!m) return;
+  m.map = tex;
+  m.emissiveMap = tex;
+  m.needsUpdate = true;
+}
+
 export class ArtManager {
   constructor(renderer) {
     this.renderer = renderer;
@@ -73,10 +91,7 @@ export class ArtManager {
           tex.minFilter = THREE.LinearMipmapLinearFilter;
         }
         tex.needsUpdate = true;
-        if (art.mesh) {
-          art.mesh.material.map = tex;
-          art.mesh.material.needsUpdate = true;
-        }
+        setTexture(art, tex);
         art._wall = tex;
         art.level = 'wall';
         art.pending = false;
@@ -96,10 +111,7 @@ export class ArtManager {
   /** Demote — hand the frame back its preview and free the big texture. */
   _unload(art) {
     if (art.level !== 'wall' || !art._wall) return;
-    if (art.mesh) {
-      art.mesh.material.map = art.tinyTexture();
-      art.mesh.material.needsUpdate = true;
-    }
+    setTexture(art, art.tinyTexture());
     art._wall.dispose();
     art._wall = null;
     art.level = 'tiny';
@@ -198,9 +210,12 @@ export function buildArtwork(art, style) {
   const inner = w + matWidth * 2;
   const innerH = h + matWidth * 2;
 
-  // the picture itself
+  // the picture itself — lit by the room, and a little by itself (see setTexture)
   const mat = new THREE.MeshStandardMaterial({
     map: art.tinyTexture(),
+    emissive: 0xffffff,
+    emissiveMap: art.tinyTexture(),
+    emissiveIntensity: style.glow ?? 0.3,
     roughness: 0.86,
     metalness: 0.0,
   });
